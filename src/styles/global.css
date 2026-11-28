@@ -251,3 +251,28 @@ main { padding-top: 44px; }
 .series-box .hed { margin: 6px 0 14px; font-size: 1.5rem; }
 .series-box ol { margin: 0; padding-left: 1.3em; line-height: 1.9; }
 .series-box strong { font-weight: 600; }
+
+/* "From my shops" ads */
+.shopad { display: flex; text-decoration: none; color: var(--ink); }
+.shopad:hover { color: var(--ink); }
+.shopad:hover .shopad-name { color: var(--accent); }
+.shopad-name { display: block; font: 400 18px/1.3 var(--serif); margin: 4px 0 8px; }
+.shopad-cta { font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; }
+.shopad-tile { flex-direction: column; background: var(--tint); padding: 18px 18px 22px; }
+.shopad-tile .shopad-media { display: block; background: #fff; margin-bottom: 14px; }
+.shopad-tile .shopad-cta { display: inline-block; margin-top: 4px; padding: 10px 16px; border-radius: 999px; background: var(--ink); color: #fff; }
+.shopad-row { gap: 14px; align-items: center; padding: 14px 0; border-bottom: 1px solid var(--line); }
+.shopad-row:last-child { border-bottom: 0; }
+.shopad-row .shopad-media { flex: 0 0 96px; }
+.shopad-row.shopad-wide .shopad-media { flex-basis: 132px; }
+.shopad-row .shopad-name { font-size: 17px; margin: 2px 0 4px; }
+.shopad-row .shopad-cta { color: var(--accent); }
+.latest-ads { margin-top: 18px; padding: 16px 18px 4px; background: var(--tint); }
+.latest-ads .shopad-row { border-color: #e2d6c9; }
+@media (max-width: 760px) { .latest-ads { display: none; } }
+/* Story rows: fixed columns so shop ads can fill any gap at the end */
+@media (min-width: 1000px) { .grid.g4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (min-width: 761px) and (max-width: 999px) { .grid.g4 { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.grid.g4 > .shopad.fill { display: none; }
+@media (min-width: 1000px) { .grid.g4 > .shopad.fill.c4 { display: flex; } }
+@media (min-width: 761px) and (max-width: 999px) { .grid.g4 > .shopad.fill.c3 { display: flex; } }

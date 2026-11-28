@@ -1,0 +1,32 @@
+---
+// A small "from my shop" tile that promotes one of Hayley's own products or stores.
+// variant "tile" fills a slot in a story grid; variant "row" is a compact line for narrow columns.
+import Img from './Img.astro';
+
+export interface Ad {
+  href: string;
+  image?: string | null;
+  imageUrl?: string | null;
+  alt: string;
+  label: string;
+  name: string;
+  cta?: string;
+  wide?: boolean;
+}
+interface Props { ad: Ad; variant?: 'tile' | 'row'; class?: string; }
+const { ad, variant = 'tile', class: cls = '' } = Astro.props;
+---
+<a class:list={['shopad', `shopad-${variant}`, ad.wide && 'shopad-wide', cls]} href={ad.href} rel="sponsored noopener" target="_blank">
+  <span class="shopad-media">
+    {!ad.image && ad.imageUrl ? (
+      <span class="media r-11 ext"><img src={ad.imageUrl} alt={ad.alt} loading="lazy" decoding="async" width="400" height="400" referrerpolicy="no-referrer" /></span>
+    ) : (
+      <Img src={ad.image} alt={ad.alt} ratio={ad.wide ? '32' : '11'} widths={variant === 'row' ? [160, 280] : [240, 400]} sizes={variant === 'row' ? '132px' : '(max-width: 999px) 30vw, 260px'} />
+    )}
+  </span>
+  <span class="shopad-body">
+    <span class="kick">{ad.label}</span>
+    <span class="shopad-name">{ad.name}</span>
+    <span class="shopad-cta">{ad.cta || 'Shop now'} <span aria-hidden="true">→</span><span class="sr-only"> (opens in a new tab)</span></span>
+  </span>
+</a>

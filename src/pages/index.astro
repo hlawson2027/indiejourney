@@ -5,6 +5,7 @@ import ArticleCard from '../components/ArticleCard.astro';
 import SeriesCard from '../components/SeriesCard.astro';
 import ProductCard from '../components/ProductCard.astro';
 import Newsletter from '../components/Newsletter.astro';
+import ShopAd, { type Ad } from '../components/ShopAd.astro';
 import { home, settings } from '../lib/settings';
 import {
   getArticles, getLookbooks, getProducts, getProductMap, getCategoryMap, getBooks, getStores, bookHref, bookHasPage,
@@ -39,6 +40,23 @@ const allProducts = await getProducts();
 const books = await getBooks();
 const stores = await getStores();
 const retailers = [...new Set(allProducts.map((p) => p.data.retailer))];
+// "From my shops" ads: Hayley's own stores and products, rotated daily (the site rebuilds every morning).
+const day = Math.floor(Date.now() / 86400000);
+const rotate = <T,>(list: T[], n: number) => list.length ? Array.from({ length: Math.min(n, list.length) }, (_, i) => list[(day + i) % list.length]) : [];
+const storeAds: Ad[] = stores
+  .filter((s) => ['kindred-tails-studio', 'quotedandpaid', 'zazzle-discover-art'].includes(s.id))
+  .map((s) => ({ href: s.data.url, image: s.data.image, alt: s.data.name, label: s.id === 'zazzle-discover-art' ? 'My Zazzle store' : 'My Etsy shop', name: s.data.name, cta: 'Visit the shop', wide: true }));
+const ownLabel = (p: (typeof allProducts)[number]) => p.data.retailer === 'Zazzle' ? 'From my Zazzle store' : p.id.startsWith('kindred-') ? 'From Kindred Tails' : 'From my Etsy shop';
+const productAd = (p: (typeof allProducts)[number]): Ad => ({ href: p.data.link, image: p.data.image, imageUrl: p.data.image_url, alt: p.data.image_alt || p.data.name, label: ownLabel(p), name: p.data.name });
+const ownProducts = allProducts.filter((p) => ['Zazzle', 'Etsy'].includes(p.data.retailer) && !p.data.hidden);
+const runningFirst = [...ownProducts.filter((p) => /run|marathon/i.test(p.data.name)), ...ownProducts.filter((p) => !/run|marathon/i.test(p.data.name))];
+// Ads that fill the empty slots at the end of a story row: 4 columns on wide screens, 3 on tablets.
+const fillers = (n: number, pool: typeof allProducts) => {
+  const need4 = (4 - (n % 4)) % 4, need3 = (3 - (n % 3)) % 3;
+  const picked = [...pool.slice(0, 3), ...rotate(pool.slice(3), 3)].slice(0, Math.max(need4, need3));
+  return picked.map((p, i) => ({ ad: productAd(p), cls: ['fill', i < need4 && 'c4', i < need3 && 'c3'].filter(Boolean).join(' ') }));
+};
+
 const leadLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
@@ -68,6 +86,12 @@ const leadLd = {
               <li><span class="num" aria-hidden="true">{i + 1}</span><a class="hed" href={articleUrl(a)}>{a.data.title}</a></li>
             ))}
           </ol>
+          {storeAds.length > 0 && (
+            <div class="latest-ads">
+              <span class="kick dark">From my shops</span>
+              {rotate(storeAds, 2).map((ad) => <ShopAd ad={ad} variant="row" />)}
+            </div>
+          )}
         </aside>
       </section>
     ) : (
@@ -82,9 +106,10 @@ const leadLd = {
         return (
           <section class="section">
             <div class="sec"><h2>{s.title || cat.data.title}</h2><span class="rule"></span><a class="more" href={categoryUrl(cat.id)}>See all</a></div>
-            <div class="grid scroller">{items.map((it) => it.kind === 'series'
+            <div class="grid scroller g4">{items.map((it) => it.kind === 'series'
               ? <SeriesCard series={it.series} count={it.count} sizes="(max-width: 760px) 72vw, 290px" />
-              : <ArticleCard article={it.article} kicker={kicker(it.article)} sizes="(max-width: 760px) 72vw, 290px" />)}</div>
+              : <ArticleCard article={it.article} kicker={kicker(it.article)} sizes="(max-width: 760px) 72vw, 290px" />)}
+              {fillers(items.length, /run/i.test(cat.id) ? runningFirst : ownProducts).map((f) => <ShopAd ad={f.ad} class={f.cls} />)}</div>
           </section>
         );
       }
