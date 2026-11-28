@@ -52,6 +52,8 @@ Gavin went for the **lychee martini**, the drink other reviewers rave about too,
 
 ![Gavin sipping his lychee martini at the bar](/uploads/turntable-img_8538.jpg)
 
+![Me and Callie under the rope chandelier at Turntable](/uploads/turntable-img_3425.jpg)
+
 ## What about the food?
 
 Beyond the corn cheese, Turntable is really a **Korean fried chicken** place, and that's what people come back for. The chicken is double-fried to get it extra crunchy, and it comes in two flavours: **soy garlic** and **hot & spicy**. If you can't choose, the half-and-half is the one most people recommend.
