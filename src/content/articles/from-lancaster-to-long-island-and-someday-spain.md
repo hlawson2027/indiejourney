@@ -35,7 +35,7 @@ Then I kept going. Dystopian worlds, alien invasions, time travel, a magical cov
 
 Running arrived later in life, and it rearranged everything. I ran the **New York City Marathon** and the **Chicago Marathon**, and then, because apparently that wasn't enough, I ran **ultramarathons in Peru and in the French Alps**.
 
-I'm in my forties and I'm not an elite athlete. I'm a regular woman who fits training around work, family and everything else. If that's you too, you're in the right place. I'll be sharing the gear I actually use, the training that actually works for real life, and the races that changed me. Find it all in [Running Adventures](/running-adventures/).
+I'm in my forties and I'm not an elite athlete. I'm a regular woman who fits training around work, family and everything else. If that's you too, you're in the right place. I'll be sharing the gear I actually use, the training that actually works for real life, and the races that changed me. Find it all in [Fitness](/running-adventures/).
 
 ## A landlord in two countries
 

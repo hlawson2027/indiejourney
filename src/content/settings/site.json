@@ -1,6 +1,6 @@
 {
   "title": "The Indie Journey",
-  "tagline": "Home · Travel · Running · Business · A life built my way",
+  "tagline": "Home · Travel · Fitness · Business · A life built my way",
   "description": "The Indie Journey is a lifestyle magazine about building an independent life: home and living, The Spain Diaries, running, travel, rentals, books and business.",
   "email": "",
   "share_image": "",
@@ -26,7 +26,7 @@
       "url": "/landlord-diaries/"
     },
     {
-      "label": "Running",
+      "label": "Fitness",
       "url": "/running-adventures/"
     },
     {
