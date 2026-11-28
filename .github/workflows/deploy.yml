@@ -4,9 +4,13 @@ on:
   # Every save in the dashboard
   push:
     branches: [main]
-  # Every morning (about 5:15 a.m. New York time), so scheduled posts appear on their date
+  # Every morning at 6 a.m. New York time, so scheduled posts appear on their date and the
+  # homepage "From my shops" tiles rotate. GitHub's clock is UTC with no daylight saving, so both
+  # times are listed: 11:00 UTC is 6 a.m. in winter (EST), 10:00 UTC is 6 a.m. in summer (EDT).
+  # The other run of the pair is harmless: the tiles only change once per day.
   schedule:
-    - cron: "15 10 * * *"
+    - cron: "0 10 * * *"
+    - cron: "0 11 * * *"
   # The "Publish site now" button in the dashboard, or Run workflow on GitHub
   workflow_dispatch:
     inputs:
