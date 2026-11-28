@@ -38,15 +38,19 @@ My favourite wall is the one opposite the bar: glass cabinets full of reel-to-re
 
 I went for the vibe and the cocktails, and it delivered on both. The bar is well stocked, and the menu leans into fun, creative cocktails, alongside Korean beers, soju and beer towers if you're with a group.
 
-Other people's favourites are worth knowing about too. The **lychee martini** gets a lot of love, and reviewers say the beer is good value, especially by the pitcher, while the cocktails cost a bit more.
+Gavin's lychee martini is a favourite with lots of other visitors too, and reviewers say the beer is good value, especially by the pitcher, while the cocktails cost a bit more.
 
 ## What we ordered
 
-We grabbed seats at the bar, which is the best spot in the house if you want to watch the bartenders at work under all those hanging glasses and records. We shared a dish of **corn cheese**, a Korean bar snack of sweet corn baked under bubbling melted cheese until it's golden on top. It's rich, gooey and perfect for picking at with a drink.
+My husband Gavin, our daughter Callie and I grabbed seats at the bar, which is the best spot in the house if you want to watch the bartenders at work under all those hanging glasses and records. Callie had the **corn cheese**, a Korean bar snack of sweet corn baked under bubbling melted cheese until it's golden on top. It's rich, gooey and perfect for picking at with a drink.
 
 ![Corn cheese and a drink on the bar](/uploads/turntable-img_8537.jpg)
 
-![Tucking into the corn cheese at the bar](/uploads/turntable-img_8536.jpg)
+![Callie tucking into the corn cheese at the bar](/uploads/turntable-img_8536.jpg)
+
+Gavin went for the **lychee martini**, the drink other reviewers rave about too, and he said it was good. Served in a pretty cut-glass coupe, it looked the part as well.
+
+![Gavin sipping his lychee martini at the bar](/uploads/turntable-img_8538.jpg)
 
 ## What about the food?
 
