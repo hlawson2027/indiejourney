@@ -83,12 +83,7 @@ In the US, Vine items are **not truly free**. Amazon gives each item an estimate
 
 ## Influencer Program vs Amazon Vine at a glance
 
-| | Influencer Program | Amazon Vine |
-|---|---|---|
-| How you join | Apply with a social account | Invitation only |
-| What you get | A storefront and commissions | Free products to review |
-| What you give | Videos, photos, lists and links | Honest written reviews |
-| How you earn | Commission on sales | You don't: items count as taxable income |
+![Influencer Program vs Amazon Vine: you apply to the Influencer Program with a social account and get a storefront and commission when people buy, in return for videos, photos, idea lists and links. Amazon Vine is invitation only and gives you free products to try in return for honest written reviews; you don't earn, and the items count as taxable income.](/uploads/amazon-influencer-vs-vine.jpg)
 
 ## What five years taught me
 
