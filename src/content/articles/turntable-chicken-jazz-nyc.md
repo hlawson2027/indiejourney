@@ -44,7 +44,7 @@ Gavin's lychee martini is a favourite with lots of other visitors too, and revie
 
 My husband Gavin, our daughter Callie and I grabbed seats at the bar, which is the best spot in the house if you want to watch the bartenders at work under all those hanging glasses and records. Callie had the **corn cheese**, a Korean bar snack of sweet corn baked under bubbling melted cheese until it's golden on top. It's rich, gooey and perfect for picking at with a drink.
 
-![Corn cheese and a drink on the bar](/uploads/turntable-img_8537.jpg)
+![Corn cheese and a lychee martini on the bar](/uploads/turntable-img_8537.jpg)
 
 ![Callie tucking into the corn cheese at the bar](/uploads/turntable-img_8536.jpg)
 
