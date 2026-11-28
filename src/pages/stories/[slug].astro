@@ -6,7 +6,7 @@ import ArticleCard from '../../components/ArticleCard.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import Newsletter from '../../components/Newsletter.astro';
 import { settings } from '../../lib/settings';
-import { shareImage } from '../../lib/images';
+import { shareImage, resolveImage } from '../../lib/images';
 import { getArticles, getCategoryMap, getProductMap, pickProducts, categoryUrl, formatDate, articleUrl, getSeriesMap, seriesParts, seriesUrl } from '../../lib/content';
 import { youtubeHtml } from '../../plugins/remark-indie.mjs';
 
@@ -29,6 +29,9 @@ const url = new URL(articleUrl(article), Astro.site).href;
 const pinPath = await shareImage(d.pin_image || d.cover, 1000);
 const pinUrl = pinPath ? new URL(pinPath, Astro.site).href : '';
 const coverPath = await shareImage(d.cover);
+// Tall (portrait) covers are shown whole in a narrower frame instead of being cropped to 3:2.
+const coverMeta = resolveImage(d.cover);
+const tallCover = !!coverMeta && coverMeta.height > coverMeta.width * 0.8;
 const ld = {
   '@context': 'https://schema.org',
   '@type': 'BlogPosting',
@@ -66,8 +69,10 @@ const ld = {
         </div>
       </header>
       {d.cover && (
-        <div class="article-cover">
-          <Img src={d.cover} alt={d.cover_alt || ''} ratio="32" eager widths={[480, 720, 1000, 1400]} sizes="(max-width: 1000px) 100vw, 1000px" pinDescription={d.title} />
+        <div class:list={['article-cover', tallCover && 'tall']}>
+          {tallCover
+            ? <Img src={d.cover} alt={d.cover_alt || ''} ratio="45" eager widths={[400, 600, 900, 1200]} sizes="(max-width: 640px) 100vw, 600px" pinDescription={d.title} />
+            : <Img src={d.cover} alt={d.cover_alt || ''} ratio="32" eager widths={[480, 720, 1000, 1400]} sizes="(max-width: 1000px) 100vw, 1000px" pinDescription={d.title} />}
         </div>
       )}
       <div class="prose">
