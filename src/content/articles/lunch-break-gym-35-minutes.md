@@ -50,7 +50,7 @@ The most useful thing you can do is decide what can move around **before** you w
 
 ## My weekly gym card
 
-Here's the weekly card I keep on my phone for days when I just want to walk in and get started. It shows my broader Tuesday to Thursday routine, including a completed Tuesday and a planned Thursday, so some exercises and weights are different from the session above. Tap or click the card to open it at full size and save it.
+Here's the weekly card I keep on my phone for days when I just want to walk in and get started. It shows my broader Tuesday to Thursday routine, including a completed Tuesday and planned Wednesday and Thursday sessions, so some exercises and weights are different from the session above. Tap or click the card to open it at full size and save it.
 
 [![Hayley's illustrated three-day Planet Fitness strength plan, with exercises, sets and reps for 35-minute lunch workouts.](/uploads/hayleys-gym-plan-planet-fitness.png)](/downloads/hayleys-gym-plan-planet-fitness.png)
 
