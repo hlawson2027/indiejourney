@@ -90,7 +90,7 @@ My final tip is to make lighting the lamps a small ritual. When it gets dark, th
 
 ## More cosy ideas
 
-If you want to see these ideas put together in a whole room, have a look at my [Warm & Soft living room lookbook](/lookbooks/warm-and-soft-living-room/), full of rust knits, amber glass and warm lamplight. For the Christmas table itself, my [Tartan Christmas Table](/lookbooks/tartan-christmas-table/) has gold candlelight at its heart.
+I've put every lamp and candleholder from this story together in my [Cosy Christmas Glow lookbook](/lookbooks/cosy-christmas-glow/), so you can see how they work side by side. If you want to see these ideas in a whole room, have a look at my [Warm & Soft living room lookbook](/lookbooks/warm-and-soft-living-room/), full of rust knits, amber glass and warm lamplight. For the Christmas table itself, my [Tartan Christmas Table](/lookbooks/tartan-christmas-table/) has gold candlelight at its heart.
 
 <small>As an Amazon Associate I earn from qualifying purchases. This post contains affiliate links; if you buy through them, I may earn a small commission at no extra cost to you.</small>
 
