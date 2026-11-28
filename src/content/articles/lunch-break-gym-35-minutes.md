@@ -3,7 +3,7 @@ title: "Can You Actually Fit a Gym Session Into a 35-Minute Lunch Break?"
 excerpt: "I fit strength training into my lunch breaks at Planet Fitness, Tuesday to Thursday. Here's what I actually got through in 35 minutes, and what I do when someone's on the machine I want."
 category: src/content/categories/running-adventures.md
 date: 2026-11-28
-draft: true
+draft: false
 series: src/content/series/lunch-break-gym.md
 series_part: 1
 cover: "/uploads/story-lunch-break-gym.jpg"
