@@ -1,8 +1,8 @@
 {
-  "updated": "2026-11-25",
+  "updated": "2026-11-29",
   "house_saved_percent": 50,
-  "income_goal_usd": 3630,
-  "usd_per_eur": 1.1,
+  "income_goal_usd": 3600,
+  "usd_per_eur": 1.09,
   "streams": [
     {
       "name": "Amazon",
