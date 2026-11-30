@@ -3,7 +3,7 @@ title: "Why I'm Trying to Cut Out Sugar (and What I've Learnt So Far)"
 excerpt: "A friend told me she has cancer, and that her doctor has told her to stay away from sugar. It stopped me in my tracks and made me look hard at my own diet. Here's what the research actually says about sugar, and how I'm cutting back."
 category: src/content/categories/running-adventures.md
 date: 2026-11-30
-draft: true
+draft: false
 cover: "/uploads/story-cutting-out-sugar.jpg"
 cover_alt: "Less sugar: why I'm cutting back, and what one conversation with a friend changed"
 seo:
