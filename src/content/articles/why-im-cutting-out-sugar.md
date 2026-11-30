@@ -64,15 +64,20 @@ Food labels don't always just say "sugar". There are more than 60 different name
 
 In the US, food labels now show **added sugars** separately from total sugars, which makes it much easier to check. And ingredients are listed from most to least, so if sugar is near the top, there's a lot of it.
 
-## How I'm cutting back
+## What I've changed so far
 
-I'm not going to pretend I've cracked it. This is a work in progress. But here's my approach:
+It's early days, but here's what I've done so far:
 
-1. **Read the labels.** This alone has been an eye-opener.
-2. **Start with drinks.** Fizzy drinks, juices and sweetened coffees are the easiest place to cut a lot of sugar fast.
-3. **Swap, don't just remove.** Plain yoghurt with berries instead of a flavoured one. Fruit when I want something sweet.
-4. **Don't go cold turkey.** Experts suggest cutting back gradually rather than all at once, and not skipping meals, which only makes cravings worse.
-5. **Keep fuelling my running.** Long runs and races are different, and sports nutrition has its place. This is about the everyday sugar I don't need.
+- **Swapped my morning coffee for hibiscus tea.** I've cut back on my morning coffee and switched to hibiscus tea instead, and honestly, it's delicious. It's a gorgeous deep red, with a tart, fruity flavour that feels like a treat without needing anything added.
+- **Dropped the bread at breakfast.** I've been having my two eggs without toast. It's a small change, but bread is one of those places sugar hides, and I haven't missed it as much as I expected.
+
+## What I'm doing next
+
+1. **Reading the labels.** This alone has been an eye-opener.
+2. **Looking at my drinks.** Fizzy drinks, juices and sweetened coffees are the easiest place to cut a lot of sugar fast. The hibiscus tea has already helped here.
+3. **Swapping, not just removing.** Plain yoghurt with berries instead of a flavoured one. Fruit when I want something sweet.
+4. **Not going cold turkey.** Experts suggest cutting back gradually rather than all at once, and not skipping meals, which only makes cravings worse.
+5. **Keeping my running fuelled.** Long runs and races are different, and sports nutrition has its place. This is about the everyday sugar I don't need.
 
 ## Why I'm sharing this
 
@@ -81,3 +86,5 @@ I'm writing this partly to keep myself accountable, and partly because I think a
 Most of all, I'm thinking of my friend. I can't change what she's going through, but I can support her, and I can learn from her. If this post makes even one person read a food label a bit more closely, that feels like a good thing to come out of a hard conversation.
 
 I'll share an update on how I'm getting on. Have you cut back on sugar? What helped you most? I'd love to hear your tips.
+
+*Want to try the hibiscus tea? [Shop hibiscus tea on Amazon](https://www.amazon.com/s?k=hibiscus+tea&tag=theindiejourn-20). As an Amazon Associate, I earn from qualifying purchases.*
