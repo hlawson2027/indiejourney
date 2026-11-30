@@ -32,11 +32,15 @@ Search TikTok and you'll find lots of runners documenting the same project in pa
 
 **Good for:** confident sewers, or a winter project you take your time over.
 
+👉 [See Daniela's poncho jacket in RUN](https://run.outsideonline.com/road/road-culture/marathon-poncho-upcycle/)
+
 ## 2. A vest
 
 A vest is a slightly easier way to get a wearable piece, with no sleeves to set in. It's one of the most popular things runners make from their ponchos, and it's perfect for chilly long runs, cheering at races or just everyday wear with the race logo on your chest.
 
 **Good for:** anyone who wants something wearable without tackling a full jacket.
+
+👉 [See Mile 27's poncho vests](https://www.mile27apparel.com/)
 
 ## 3. A tote bag
 
@@ -45,6 +49,8 @@ If you want something you'll actually use every day, make a tote. **Will Ngo**, 
 A tote is one of the easiest projects on this list: mostly straight lines, and the poncho's Statue of Liberty and race branding make a great feature on the front.
 
 **Good for:** beginners and anyone who wants a daily reminder of race day.
+
+👉 [See Will's poncho tote on LetsRun](https://www.letsrun.com/forum/flat_read.php?thread=12475128)
 
 ## 4. A mini poncho
 
@@ -61,7 +67,7 @@ Some runners have even cut theirs down into a mini poncho. It's a fun way to kee
 
 You don't need a sewing machine to get in on this.
 
-- **Etsy makers** sell made-to-order poncho totes, where you send in your poncho and they make it into a bag. One custom listing I found was priced from around $80 to $95, and reviewers love that they finally have a use for their poncho.
+- **Etsy makers** sell made-to-order poncho totes, where you send in your poncho and they make it into a bag. One custom listing I found was priced from around $80 to $95, and reviewers love that they finally have a use for their poncho. [See an example on Etsy](https://www.etsy.com/listing/4483615311/custom-nyc-marathon-poncho-tote-bag).
 - **Mile 27 Apparel** offers a mail-in service. You send them your poncho, and they turn it into a vest or jacket and post it back to you.
 
 ## Tips before you cut
