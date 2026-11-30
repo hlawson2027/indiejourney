@@ -14,7 +14,7 @@ If you've run the New York City Marathon, you'll know the moment. You cross the 
 
 Then you get home, and it sits in a drawer.
 
-But a lot of runners aren't leaving it there. They're turning their ponchos into jackets, vests and tote bags, so they can wear or carry their race long after November. I've been looking at what people have made, and as a designer, I love it.
+But a lot of runners aren't leaving it there. They're turning their ponchos into jackets, vests and tote bags, so they can wear or carry their race long after November. Mine is one of them. I've been trying to decide what to do with my poncho, so I've been looking at what other people have made. As a designer, I love it.
 
 ## A quick bit of poncho history
 
@@ -75,6 +75,6 @@ You don't need a sewing machine to get in on this.
 
 What I love about this trend is that the poncho means more than any T-shirt. It's the thing that kept you warm when you were exhausted, emotional and walking like a newborn deer out of Central Park. Turning it into something you'll use every day keeps that feeling close.
 
-Have you made something from yours? I'd love to see it.
+As for mine, I'm still deciding. A quilted jacket is very tempting, but a vest or a tote might be the thing I'd actually use most. I'll share whatever I end up making. Have you made something from yours? I'd love to see it, and it might just help me decide.
 
 *Want to relive race day? Read [my NYC Marathon race day story](/stories/my-nyc-marathon-race-day/).*
