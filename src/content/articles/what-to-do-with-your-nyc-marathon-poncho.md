@@ -14,7 +14,7 @@ If you've run the New York City Marathon, you'll know the moment. You cross the 
 
 Then you get home, and it sits in a drawer.
 
-But a lot of runners aren't leaving it there. They're turning their ponchos into jackets, vests and tote bags, so they can wear or carry their race long after November. Mine is one of them. I've been trying to decide what to do with my poncho, so I've been looking at what other people have made. As a designer, I love it.
+But a lot of runners aren't leaving it there. They're turning their ponchos into jackets, vests and tote bags, so they can wear or carry their race long after November. My poncho is still at home while I decide what to do with it, so I've been looking at what other people have made. As a designer, I love it.
 
 ## A quick bit of poncho history
 
