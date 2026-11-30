@@ -52,6 +52,12 @@ A tote is one of the easiest projects on this list: mostly straight lines, and t
 
 👉 [See Will's poncho tote on LetsRun](https://www.letsrun.com/forum/flat_read.php?thread=12475128)
 
+If you'd rather someone else did the sewing, **Bailey at BaileysWayDesigns**, a maker in Astoria, Queens, turns runners' ponchos into totes like this one.
+
+![An orange NYC Marathon poncho turned into a tote bag by BaileysWayDesigns](/uploads/poncho-tote-baileyswaydesigns.jpg)
+
+*Photo: [BaileysWayDesigns on Etsy](https://baileyswaydesigns.etsy.com/listing/4483615311), used with permission.*
+
 ## 4. A mini poncho
 
 Some runners have even cut theirs down into a mini poncho. It's a fun way to keep the original look in a smaller, more wearable size, or as a keepsake for a little one.
@@ -67,7 +73,7 @@ Some runners have even cut theirs down into a mini poncho. It's a fun way to kee
 
 You don't need a sewing machine to get in on this.
 
-- **Etsy makers** sell made-to-order poncho totes, where you send in your poncho and they make it into a bag. One custom listing I found was priced from around $80 to $95, and reviewers love that they finally have a use for their poncho. [See an example on Etsy](https://www.etsy.com/listing/4483615311/custom-nyc-marathon-poncho-tote-bag).
+- **Etsy makers** sell made-to-order poncho totes, where you send in your poncho and they make it into a bag. One custom listing I found was priced from around $80 to $95, and reviewers love that they finally have a use for their poncho. [See an example on Etsy](https://baileyswaydesigns.etsy.com/listing/4483615311).
 - **Mile 27 Apparel** offers a mail-in service. You send them your poncho, and they turn it into a vest or jacket and post it back to you.
 
 ## Tips before you cut
