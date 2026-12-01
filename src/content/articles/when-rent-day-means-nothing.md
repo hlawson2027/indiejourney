@@ -4,6 +4,8 @@ excerpt: "I thought people paid their rent. Now the first of the month is when I
 category: src/content/categories/landlord-diaries.md
 date: 2026-12-01
 draft: false
+cover: "/uploads/story-rent-day-means-nothing.jpg"
+cover_alt: "A calendar illustration: Rent day means nothing"
 seo:
   title: "Tenants Not Paying Rent: The Dark Side of Being a Chicago Landlord | The Indie Journey"
   description: "A landlord's honest take on late and unpaid rent in Chicago: capped late fees, eviction lawyers, and a tenant four months behind."
