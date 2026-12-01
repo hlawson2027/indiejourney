@@ -39,6 +39,7 @@ content:
       - name: publish-now
         label: Publish site now
         workflow: deploy.yml
+        scope: collection
         confirm:
           title: Publish now?
           message: Rebuilds the website so your latest saved changes go live in about two minutes.
