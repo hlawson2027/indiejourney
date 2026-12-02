@@ -1,0 +1,83 @@
+---
+title: "November 2026 Affiliate Income Report: $702 and Past $3,000 in Total"
+excerpt: "My real affiliate numbers for November: $702 from Amazon, my second-best month ever, my best month yet for offsite links, and where we stand on the road to Spain."
+category: src/content/categories/business.md
+also_in:
+  - src/content/categories/spain-diaries.md
+date: 2026-12-02
+draft: false
+pinned: false
+cover: "/uploads/story-november-2026-numbers.jpg"
+cover_alt: "November affiliate numbers: $702, and past $3,000 in total"
+seo:
+  title: "November 2026 Affiliate Income Report: $702 (Real Numbers) | The Indie Journey"
+  description: "My November 2026 Amazon Influencer, Creator Connections, offsite link and Walmart Creator earnings, with clicks, best sellers and progress toward our Spain income goal."
+---
+November is done, so here are the real numbers, as promised. When I wrote [How I've Earned $2,878 in Commissions So Far](/stories/my-affiliate-income-journey-so-far/), November was only 25 days old. Now I have the full month.
+
+**The headline: I earned $702.32 in November.** It wasn't my best month (that's still October), but it was my **second-best month ever**, and it pushed my total since June **past $3,000**.
+
+[[spain-tracker]]
+
+![Bar chart of monthly affiliate commissions in 2026: June $109, July $285, August $520, September $589, October $840, November $702](/uploads/affiliate-income-june-november.jpg)
+
+## November at a glance
+
+| Where it came from | November |
+| --- | --- |
+| Creator Connections (brand campaigns) | $530.19 |
+| Amazon storefront commissions | $166.11 |
+| Offsite Amazon commissions (Pinterest, this site, social) | $6.02 |
+| Walmart Creator | $0.00 |
+| **Total** | **$702.32** |
+
+Creator Connections and offsite links overlap a little: $15.23 of the Creator Connections money came through my offsite links. Counted together, **my offsite links earned $21.25** in November ($20.37 in the US and $0.88 in the UK).
+
+## The storefront is still doing the heavy lifting
+
+My Amazon storefront and the videos on product pages brought in **$681.07**, which is **97% of the month**. Behind that:
+
+- **6,513 clicks**
+- **406 items shipped**
+- **A 6.23% conversion rate**
+
+Most of that money came from Creator Connections, where brands pay a higher commission for a set time. It's the same pattern as every other month: about three-quarters of my income comes from these campaigns.
+
+## Why November came in under October
+
+Honestly, October was a bit of an outlier. My Creator Connections earnings dropped from about $638 in October to about $530 in November, and storefront commissions dipped from about $196 to $166.
+
+Campaigns come and go, and some of the ones that did well for me in October ended or ran out of budget. That's exactly why I want more of my income to come from places I control, which brings me to the good news.
+
+## My best month yet for offsite links
+
+**$21.25 doesn't sound like much, but it's my best offsite month ever.** Before November, my offsite links had earned under $10 all year.
+
+My links got **5,079 clicks** in November. The products that earned the most through them were:
+
+- A heated outdoor cat bed (about $9)
+- A men's Cuban link chain (about $9)
+- A retro portable CD player with Bluetooth (about $7)
+
+Clicks are clearly coming in now. The next job is getting more of them to turn into orders, with better product picks and pins that match what people are searching for at Christmas.
+
+## Walmart: still a slow burn
+
+No new Walmart commissions in November. My Walmart Creator total is still **$27.18 in sales and $1.22 in commissions**. My storefront did get **19 visits** in the last week, up 180%, and I now have **11 collections**, so people are starting to find it. I'll keep adding a new collection every day and report back.
+
+## Where we are against our Spain goal
+
+To move to Spain, Gavin and I need about **$3,600 a month (about €3,300)** coming in. November's $702 is about **20% of that goal** (about €644). Six months ago, it was zero.
+
+My separate goal is to get my **offsite income to $1,000 a month**. At $21.25, I'm at about 2%. There's a long way to go, but the line is finally moving.
+
+## What I'm doing in December
+
+- **Riding the Christmas wave.** December is the biggest shopping month of the year, so my pins, idea lists and gift guides are all focused on gifts.
+- **A new list every day.** A themed Amazon idea list, a Walmart collection and a Zazzle collection, each with 10 products.
+- **More stories here.** Real posts that link to the things I actually use and recommend.
+- **Keep making videos.** Every one I add keeps earning long after I post it.
+
+I'll be back in early January with December's numbers, good or bad. If you're on your own affiliate journey, I'd love to hear how your November went.
+
+<small>Figures come from my Amazon Associates (US and UK) and Walmart Creator dashboards for November 1–30, 2026, checked on December 2, 2026. Amazon can still adjust figures for returns. Earlier months are as reported in my November 26 post. Other affiliate programs and my Zazzle store aren't included. Euro amounts use about $1.09 to €1. As an Amazon Associate I earn from qualifying purchases. This post contains affiliate links; if you buy through them, I may earn a small commission at no extra cost to you.</small>

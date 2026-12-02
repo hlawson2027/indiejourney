@@ -1,12 +1,12 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-12-02",
   "house_saved_percent": 50,
   "income_goal_usd": 3600,
   "usd_per_eur": 1.09,
   "streams": [
     {
       "name": "Amazon",
-      "usd_per_month": 840
+      "usd_per_month": 702
     },
     {
       "name": "Walmart",
@@ -21,5 +21,5 @@
       "usd_per_month": 0
     }
   ],
-  "note": "Amazon figure is our October 2026 earnings (our last full month). Updated every week."
+  "note": "Amazon figure is our November 2026 earnings (our last full month). Updated every week."
 }
