@@ -21,6 +21,14 @@ November is done, so here are the real numbers, as promised. When I wrote [How I
 
 ![Bar chart of monthly affiliate commissions in 2026: June $109, July $285, August $520, September $589, October $840, November $702](/uploads/affiliate-income-june-november.jpg)
 
+## A busy month away from my storefront
+
+November was a full one. I ran the [New York City Marathon](/stories/my-nyc-marathon-race-day/), then went straight into work trips: the **SEMA trade show in Las Vegas** and **a trade show in London**.
+
+So, just like October, I barely touched my storefront. I made **about 10 new videos** and spent **about two hours** on it all month. Everything else you see below came from work I'd already done: the hundreds of videos already on my storefront, the Creator Connections campaigns I'd joined, and the automations running in the background.
+
+That's the part I'm proudest of. Two months in a row, life took over, and the business kept earning anyway.
+
 ## November at a glance
 
 | Where it came from | November |
@@ -60,6 +68,12 @@ My links got **5,079 clicks** in November. The products that earned the most thr
 - A retro portable CD player with Bluetooth (about $7)
 
 Clicks are clearly coming in now. The next job is getting more of them to turn into orders, with better product picks and pins that match what people are searching for at Christmas.
+
+## My automations: running, but not paying much yet
+
+While I was away, my automations kept posting for me on **Pinterest**, **YouTube** and **Facebook**. They create and share pins, Shorts and posts for my products without me having to sit down and do it.
+
+I'll be honest: they don't bring in much yet. All of my offsite links together earned $21.25 in November. But they run whether I'm at a marathon, a trade show or asleep, and they're the reason those 5,079 clicks happened at all in a month I was hardly at my desk. I'm treating them like my storefront videos in the early days: the payoff comes later, once there's enough content out there working for me.
 
 ## Walmart: still a slow burn
 
