@@ -61,11 +61,7 @@ Campaigns come and go, and some of the ones that did well for me in October ende
 
 **$21.25 doesn't sound like much, but it's my best offsite month ever.** Before November, my offsite links had earned under $10 all year.
 
-My links got **5,079 clicks** in November. The products that earned the most through them were:
-
-- A heated outdoor cat bed (about $9)
-- A men's Cuban link chain (about $9)
-- A retro portable CD player with Bluetooth (about $7)
+My links got **5,079 clicks** in November.
 
 Clicks are clearly coming in now. The next job is getting more of them to turn into orders, with better product picks and pins that match what people are searching for at Christmas.
 
@@ -85,7 +81,15 @@ To move to Spain, Gavin and I need about **$3,600 a month (about €3,300)** com
 
 My separate goal is to get my **offsite income to $1,000 a month**. At $21.25, I'm at about 2%. There's a long way to go, but the line is finally moving.
 
+## Something odd I noticed about myself
+
+Here's a funny one. When a brand sends me a product for free, I'm **far more excited to film the video** than when I've bought the product myself. It's the same work either way, and you'd think spending my own money would make me keener to earn it back. But it's the opposite. A free product feels like a little gift, and I can't wait to open it and get it on camera.
+
+So I'm going to lean into that, and point it at the part of my business that already pays the most.
+
 ## What I'm doing in December
+
+- **Focusing on Creator Connections.** Creator Connections is already about three-quarters of my income, so in December I'm putting my energy into getting more sales from those campaigns, starting with products brands send me.
 
 - **Riding the Christmas wave.** December is the biggest shopping month of the year, so my pins, idea lists and gift guides are all focused on gifts.
 - **A new list every day.** A themed Amazon idea list, a Walmart collection and a Zazzle collection, each with 10 products.
