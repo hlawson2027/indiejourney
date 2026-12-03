@@ -22,11 +22,11 @@ Five exercises, two sets each on the machines, and a kettlebell finisher.
 
 | Exercise | What I logged |
 |---|---|
-| Seated leg press | 12 reps at 125 lb, then 10–12 reps at 150 lb |
-| Seated row | 12 reps at 40 lb, then 12–15 reps at 50 lb |
-| Seated leg extension | 10 reps at 35 lb, then 10–12 reps at 40 lb |
-| Chest press | 12 reps at 35 lb, then 10–12 reps at 45 lb |
-| Kettlebell around-the-body passes | 20 lb, 20 passes each direction |
+| Seated leg press | Set 1: 125 lb × 12<br>Set 2: 150 lb × 10–12 |
+| Seated row | Set 1: 40 lb × 12<br>Set 2: 50 lb × 12–15 |
+| Seated leg extension | Set 1: 35 lb × 10<br>Set 2: 40 lb × 10–12 |
+| Chest press | Set 1: 35 lb × 12<br>Set 2: 45 lb × 10–12 |
+| Kettlebell around-the-body passes | 20 lb × 20 each direction |
 
 As before, these are my weights, not targets. Choose loads where the last couple of reps feel like work, but you could still do a couple more with good form.
 

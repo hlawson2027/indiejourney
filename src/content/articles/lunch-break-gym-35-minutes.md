@@ -26,11 +26,11 @@ Here's one session straight from my workout log. Two lower-body machines, an upp
 
 | Exercise | What I logged |
 |---|---|
-| Seated leg press | 12 reps at 125 lb, then 12 reps at 150 lb |
-| Seated leg curl | 10 reps at 35 lb, then 10 reps at 40 lb |
-| Seated row | 10 reps at 40 lb, then 20 reps at 50 lb |
-| Chest press | 12 reps at 35 lb, then 12 reps at 45 lb |
-| Kettlebell around-the-body passes | 50 passes in total with a 15 lb kettlebell |
+| Seated leg press | Set 1: 125 lb × 12<br>Set 2: 150 lb × 12 |
+| Seated leg curl | Set 1: 35 lb × 10<br>Set 2: 40 lb × 10 |
+| Seated row | Set 1: 40 lb × 10<br>Set 2: 50 lb × 20 |
+| Chest press | Set 1: 35 lb × 12<br>Set 2: 45 lb × 12 |
+| Kettlebell around-the-body passes | 15 lb × 50 passes in total |
 
 I started with my legs, because the leg press and leg curl are the big ones for a runner and I wanted them done while I was fresh. Then I moved to my upper body: a pull on the seated row and a push on the chest press, so my back and chest got equal attention. The kettlebell passes at the end are a nice way to wake up my core and shoulders before heading back to my desk.
 
