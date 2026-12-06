@@ -42,7 +42,7 @@ You can find them all on [My Stores](/stores/).
 
 ## The Spain plan
 
-All of this is building toward one big goal: Gavin and I are working toward retiring to the **Alicante area of Spain** in the next few years. Every book, rental and side business is a step on that road. I've shared the why, the real numbers and our progress tracker in [Why We're Moving to Spain](/stories/why-we-are-moving-to-spain/), and I'm writing about the whole journey in [The Spain Diaries](/spain-diaries/).
+All of this is building toward one big goal: Gavin and I are working toward retiring to the **Alicante area of Spain** in the next few years. Every book, rental and side business is a step on that road. I've shared the why, the real numbers and our progress tracker in [Why We're Moving to Spain](/stories/why-we-are-moving-to-spain/), and I'm writing about the whole journey in [The Europe Diaries](/europe-diaries/).
 
 ## Why The Indie Journey
 

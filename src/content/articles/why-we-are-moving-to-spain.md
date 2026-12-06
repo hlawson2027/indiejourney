@@ -1,7 +1,7 @@
 ---
 title: "Why We're Moving to Spain (and Exactly How We're Paying for It)"
 excerpt: "A dream that started when we moved to America over 20 years ago. Why Alicante, the sunshine, the slower days, being closer to family, and the real numbers behind our plan to retire to Spain."
-category: src/content/categories/spain-diaries.md
+category: src/content/categories/europe-diaries.md
 date: 2026-11-25
 draft: false
 pinned: true
@@ -11,7 +11,7 @@ seo:
   title: "Why We're Moving to Spain: The Dream, the Numbers and the Plan | The Indie Journey"
   description: "Why Gavin and I are planning to retire to Spain: cost of living in Alicante compared to New York, sunshine compared to England, the visa income we need, our house savings, and how affiliate income is getting us there."
 ---
-Welcome to The Spain Diaries. If you're new here, this is the place to start, because everything else on this site, every side job, every story and every shop, points back to one dream: **my husband Gavin and I are moving to Spain.**
+Welcome to The Europe Diaries. If you're new here, this is the place to start, because everything else on this site, every side job, every story and every shop, points back to one dream: **my husband Gavin and I are moving to Spain.**
 
 We're not there yet, but we're aiming to make the move **in the next few years**. This is the story of how we're getting there, with the real numbers, the wins and the slow bits. I hope you'll come along for the journey.
 
@@ -100,7 +100,7 @@ If you ever buy something through a link on this site, my [shop](/shop/), my [st
 
 ## Follow the journey
 
-I'll be sharing it all here in The Spain Diaries: how the savings are going, our monthly income updates, the visa paperwork, house hunting, the towns we're considering, and eventually (fingers crossed) life in Spain itself.
+I'll be sharing it all here in The Europe Diaries: how the savings are going, our monthly income updates, the visa paperwork, house hunting, the towns we're considering, and eventually (fingers crossed) life in Spain itself.
 
 If you want the backstory first, read [From Lancaster to Long Island (and Someday, Spain)](/stories/from-lancaster-to-long-island-and-someday-spain/).
 

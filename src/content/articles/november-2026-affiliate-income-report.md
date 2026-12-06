@@ -3,7 +3,7 @@ title: "November 2026 Affiliate Income Report: $702 and Past $3,000 in Total"
 excerpt: "My real affiliate numbers for November: $702 from Amazon, my second-best month ever, my best month yet for offsite links, and where we stand on the road to Spain."
 category: src/content/categories/business.md
 also_in:
-  - src/content/categories/spain-diaries.md
+  - src/content/categories/europe-diaries.md
 date: 2026-12-02
 draft: false
 pinned: false

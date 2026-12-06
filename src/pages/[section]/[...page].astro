@@ -1,5 +1,5 @@
 ---
-// One route serves both category pages (/spain-diaries/, /spain-diaries/2/)
+// One route serves both category pages (/europe-diaries/, /europe-diaries/2/)
 // and simple pages such as /about/, so new ones appear without new code.
 import type { GetStaticPaths } from 'astro';
 import { getCollection, render } from 'astro:content';
@@ -47,7 +47,7 @@ if (props.kind === 'page') Content = (await render(props.entry)).Content;
         <h1 class="hed">{props.category.data.title}</h1>
         {props.category.data.description && <p class="dek">{props.category.data.description}</p>}
       </header>
-      {props.category.id === 'spain-diaries' && props.page.currentPage === 1 && <div class="rts-wrap" set:html={spainTrackerHtml()} />}
+      {props.category.id === 'europe-diaries' && props.page.currentPage === 1 && <div class="rts-wrap" set:html={spainTrackerHtml()} />}
       {props.page.data.length ? (
         <div class="grid wide">
           {props.page.data.map((it: any) => it.kind === 'series'

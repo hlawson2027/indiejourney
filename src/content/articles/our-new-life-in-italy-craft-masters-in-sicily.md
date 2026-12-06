@@ -1,7 +1,7 @@
 ---
 title: "Our New Life in Italy? Why a Craft Master's in Sicily Changed Everything"
 excerpt: "Spain has been the dream for twenty years. Then I found a craft and design master's in Siracusa, and for the first time the map in my head shifted."
-category: src/content/categories/spain-diaries.md
+category: src/content/categories/europe-diaries.md
 date: 2026-12-05
 draft: false
 cover: "/uploads/italy-ortigia-aerial.jpg"

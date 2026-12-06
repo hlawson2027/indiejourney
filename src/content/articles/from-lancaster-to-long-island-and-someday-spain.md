@@ -47,7 +47,7 @@ Over the years I've built a handful of small businesses alongside my work: my [A
 
 ## Where it's all heading
 
-Here's the big goal behind all of it: my husband and I are working toward **retiring to Spain**. Every book, rental and side project is a step on that road. I'll be documenting the plan, the research and, one day, the move itself in [The Spain Diaries](/spain-diaries/).
+Here's the big goal behind all of it: my husband and I are working toward **retiring to Spain**. Every book, rental and side project is a step on that road. I'll be documenting the plan, the research and, one day, the move itself in [The Europe Diaries](/europe-diaries/).
 
 ## Why I started The Indie Journey
 

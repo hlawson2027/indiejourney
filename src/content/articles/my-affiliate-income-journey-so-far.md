@@ -1,7 +1,7 @@
 ---
 title: "How I've Earned $2,878 in Commissions So Far (Real Numbers)"
 excerpt: "The honest numbers behind our Spain plan: what I've earned from my Amazon storefront, Creator Connections, offsite links and Walmart, month by month, plus the course, the 200-video challenge and what comes next."
-category: src/content/categories/spain-diaries.md
+category: src/content/categories/europe-diaries.md
 date: 2026-11-26
 draft: false
 pinned: false

@@ -1,2 +1,5 @@
 /my-journey/ /about/ 301
 /my-journey /about/ 301
+/spain-diaries/ /europe-diaries/ 301
+/spain-diaries /europe-diaries/ 301
+/spain-diaries/* /europe-diaries/:splat 301

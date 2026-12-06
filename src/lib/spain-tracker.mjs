@@ -1,5 +1,5 @@
 // Builds the "Road to Spain" tracker box from src/content/settings/spain-tracker.json.
-// Used by the Spain Diaries page and by the [[spain-tracker]] shortcode in stories.
+// Used by the Europe Diaries page and by the [[spain-tracker]] shortcode in stories.
 import fs from 'node:fs';
 import path from 'node:path';
 
