@@ -1,7 +1,7 @@
 // Turns simple things typed in the dashboard editor into rich blocks:
 //   • a paragraph that is just  [[product: Product name]]  → a shoppable product card
 //   • a paragraph that is just  [[lists: list-one, list-two]]  → a grid of shoppable list/collection cards
-//   • a paragraph that is just  [[spain-tracker]]  → the Road to Spain progress box
+//   • a paragraph that is just  [[spain-tracker]]  → the Road to Europe progress box
 //   • a paragraph that is just a YouTube link            → a fast, click-to-play video
 //   • images uploaded into the article body (/uploads/…)  → optimized by Astro
 import fs from 'node:fs';

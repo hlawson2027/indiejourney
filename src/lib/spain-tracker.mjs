@@ -1,4 +1,4 @@
-// Builds the "Road to Spain" tracker box from src/content/settings/spain-tracker.json.
+// Builds the "Road to Europe" tracker box from src/content/settings/spain-tracker.json.
 // Used by the Europe Diaries page and by the [[spain-tracker]] shortcode in stories.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -21,10 +21,10 @@ export function spainTrackerHtml() {
   const list = streams
     .map((s) => `<li><span>${esc(s.name)}</span><strong>${Number(s.usd_per_month) ? usd(s.usd_per_month) : 'Building'}</strong></li>`)
     .join('');
-  return `<aside class="rts" aria-label="Road to Spain tracker">
-<p class="kick">The Road to Spain · Tracker</p>
+  return `<aside class="rts" aria-label="Road to Europe tracker">
+<p class="kick">The Road to Europe · Tracker</p>
 <div class="rts-grid">
-<div class="rts-item"><p class="rts-label">House fund</p><p class="rts-big">${house}%<span> saved</span></p>${bar(house)}<p class="rts-sub">Goal: buy our home in Spain outright</p></div>
+<div class="rts-item"><p class="rts-label">House fund</p><p class="rts-big">${house}%<span> saved</span></p>${bar(house)}<p class="rts-sub">Goal: buy our home in Europe outright</p></div>
 <div class="rts-item"><p class="rts-label">Monthly income</p><p class="rts-big">${usd(income)}<span> of ${usd(goal)}</span></p>${bar(incPct)}<p class="rts-sub">${incPct}% of our goal · about ${eur(income / rate)} of ${eur(goal / rate)}</p></div>
 </div>
 ${list ? `<ul class="rts-streams">${list}</ul>` : ''}
