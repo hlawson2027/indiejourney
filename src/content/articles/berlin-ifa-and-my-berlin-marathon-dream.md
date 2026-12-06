@@ -12,7 +12,7 @@ seo:
 ---
 Berlin had been on my list for a long time, and this September I finally got there.
 
-I was in the city during **IFA**, the giant consumer tech show, so my days were a mix of futuristic gadgets, wandering, shopping and walking past landmarks I'd only ever seen in photos. And somewhere along the way, I started looking at the wide, flat streets and thinking: I want to run here.
+I was in Berlin for **IFA**, the giant consumer tech show, so my days were a mix of futuristic gadgets, wandering, shopping and walking past landmarks I'd only ever seen in photos. And somewhere along the way, I started looking at the wide, flat streets and thinking: I want to run here.
 
 ![Hello from my Berlin hotel bed](/uploads/berlin-img_7069.jpg)
 
@@ -65,9 +65,9 @@ It's one of the six original **World Marathon Majors**. I've already run Chicago
 
 The course starts and finishes in the Tiergarten, close to the Victory Column, and the final stretch takes runners **through the Brandenburg Gate**. Since 1990, the year of German reunification, the course has passed through both halves of the city. Running through that gate in the last few hundred metres must be one of the most emotional finishes in the sport.
 
-**How do you get in?** Like most of the Majors, Berlin gives out race entries by lottery. The ballot for the **2027 race on 26 September 2027** has already closed and the results came out on 3 December, so my next chance is the ballot for 2028, which usually opens soon after each year's race. Charity places are another way in.
+**How do you get in?** Like most of the Majors, Berlin gives out race entries by lottery, and the ballot usually opens soon after each year's race. Charity places are another way in.
 
-I'll be entering. And when I do get my place, you'll be the first to know.
+I didn't enter the ballot for the **2027 race on 26 September 2027**. I've got tickets to see Oasis, and that had to come first! But Berlin is firmly on my list, and hopefully in a few years I'll be on that start line. When I get my place, you'll be the first to know.
 
 ## Berlin, I'll be back
 
