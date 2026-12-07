@@ -3,7 +3,7 @@ title: "I'm Launching a Pet Portrait Shop on Etsy for Christmas: Meet Kindred Ta
 excerpt: "My newest business is a digital Etsy shop for pet lovers: custom Christmas and Santa pet portraits, royal and cartoon portraits, and practical printables for every kind of pet. Here's why I started it, what I'm selling, and my goal for the first 90 days."
 category: src/content/categories/business.md
 date: 2026-12-07
-draft: true
+draft: false
 cover: "/uploads/story-kindred-tails-launch.jpg"
 cover_alt: "Kindred Tails Studio pet portraits: a Santa pet portrait, a royal pet portrait, a Christmas watercolour wreath portrait and a cartoon pet portrait"
 seo:
