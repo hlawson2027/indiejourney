@@ -2,7 +2,7 @@
 title: "My Best Month Took Just 2 Hours: What October Taught Me About Building Systems"
 excerpt: "In October I ran the Chicago Marathon, spent two hours on my Amazon storefront and posted about 10 new videos. It was still my best month ever. Here's why, and what it taught me about building a business that keeps going when you can't."
 category: src/content/categories/business.md
-date: 2026-11-26
+date: 2026-11-26T16:00:00Z
 draft: false
 pinned: false
 cover: "/uploads/story-two-hour-october.jpg"
@@ -11,7 +11,7 @@ seo:
   title: "My Best Month Took Just 2 Hours: What October Taught Me About Building Systems | The Indie Journey"
   description: "How a month of almost no work on my Amazon Influencer storefront became my best month at $840: the videos, Creator Connections and automations that kept earning while I ran the Chicago Marathon."
 series: src/content/series/amazon-affiliate-diaries.md
-series_part: 3
+series_part: 2
 ---
 October should have been a terrible month for my Amazon storefront.
 

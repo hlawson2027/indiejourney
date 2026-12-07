@@ -15,7 +15,10 @@ export const getStaticPaths = (async () => {
     .filter((p) => p.props.parts.length > 0);
 }) satisfies GetStaticPaths;
 
-const { series, parts } = Astro.props;
+const { series } = Astro.props;
+// Every series lists newest first (latest part at the top).
+const parts = [...Astro.props.parts].sort((a, b) =>
+  b.data.date.getTime() - a.data.date.getTime() || (b.data.series_part ?? 0) - (a.data.series_part ?? 0));
 const d = series.data;
 const label = (a: (typeof parts)[number]) => (/packed/i.test(a.data.title) ? 'Extra' : a.data.series_part ? `Part ${a.data.series_part}` : '');
 ---

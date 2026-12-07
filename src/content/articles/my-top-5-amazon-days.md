@@ -1,7 +1,7 @@
 ---
 title: My Top 5 Amazon Days (and the One That Beat Cyber Monday)
 draft: false
-date: 2026-12-02
+date: 2026-12-02T16:00:00Z
 category: src/content/categories/business.md
 excerpt: >-
   Counting down my five best Amazon earning days from the holiday rush, ending

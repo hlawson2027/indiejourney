@@ -11,7 +11,7 @@ seo:
   title: "How I Got Into the Amazon Influencer Program and Amazon Vine After 5 Years | The Indie Journey"
   description: "My five-year journey from Amazon Associates (through my books) to the Amazon Influencer Program, plus an Amazon Vine invite on the same day. How both programs work: storefronts, onsite videos, Vine tiers and tax."
 series: src/content/series/amazon-affiliate-diaries.md
-series_part: 1
+series_part: 3
 ---
 Some things in business happen overnight. This one took me five years.
 

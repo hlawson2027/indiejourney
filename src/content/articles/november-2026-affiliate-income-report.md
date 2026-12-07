@@ -4,7 +4,7 @@ excerpt: "My real affiliate numbers for November: $702 from Amazon, my second-be
 category: src/content/categories/business.md
 also_in:
   - src/content/categories/europe-diaries.md
-date: 2026-12-02
+date: 2026-12-02T15:00:00Z
 draft: false
 pinned: false
 cover: "/uploads/story-november-2026-numbers.jpg"

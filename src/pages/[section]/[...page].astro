@@ -25,13 +25,10 @@ export const getStaticPaths = (async ({ paginate }) => {
   const out: any[] = [];
   for (const c of categories) {
     claim(c.id, 'category');
-    // The Europe Diaries read like a diary: oldest first, so the journey unfolds in order.
-    // Every other category: newest first.
+    // Every category: newest first.
     const time = (a: any) => a.data.date.getTime();
     const items = collapseSeries(articles.filter((a) => inCategory(a, c.id))
-      .sort(c.id === 'europe-diaries'
-        ? (a, b) => time(a) - time(b) || Number(b.data.pinned) - Number(a.data.pinned)
-        : (a, b) => time(b) - time(a)), seriesMap, c.id);
+      .sort((a, b) => time(b) - time(a)), seriesMap, c.id);
     out.push(...paginate(items, { params: { section: c.id }, props: { kind: 'category', category: c }, pageSize: 24 }));
   }
   for (const p of pages) {
@@ -64,8 +61,8 @@ if (props.kind === 'page') Content = (await render(props.entry)).Content;
       )}
       {(props.page.url.prev || props.page.url.next) && (
         <nav class="share" aria-label="More pages" style="margin-top:48px">
-          {props.page.url.prev && <a href={props.page.url.prev}>← {props.category.id === 'europe-diaries' ? 'Earlier' : 'Newer'}</a>}
-          {props.page.url.next && <a href={props.page.url.next}>{props.category.id === 'europe-diaries' ? 'Later' : 'Older'} →</a>}
+          {props.page.url.prev && <a href={props.page.url.prev}>← Newer</a>}
+          {props.page.url.next && <a href={props.page.url.next}>Older →</a>}
         </nav>
       )}
       <Newsletter />

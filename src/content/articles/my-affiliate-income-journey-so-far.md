@@ -4,7 +4,7 @@ excerpt: "The honest numbers behind our Spain plan: what I've earned from my Ama
 category: src/content/categories/business.md
 also_in:
   - src/content/categories/europe-diaries.md
-date: 2026-11-26
+date: 2026-11-26T15:00:00Z
 draft: false
 pinned: false
 cover: "/uploads/story-affiliate-income-journey.jpg"
@@ -13,7 +13,7 @@ seo:
   title: "How I've Earned $2,878 in Affiliate Commissions So Far (Real Numbers) | The Indie Journey"
   description: "A transparent, month-by-month look at my Amazon Influencer storefront, Creator Connections, offsite Amazon links and Walmart Creator earnings, and my plan to reach €3,300 a month for our move to Spain."
 series: src/content/series/amazon-affiliate-diaries.md
-series_part: 2
+series_part: 1
 ---
 When I wrote about [why we're moving to Spain](/stories/why-we-are-moving-to-spain/), I promised to be open about the numbers. To get our visa, Gavin and I need about **€3,300 a month (about $3,630)** coming in, and a big part of that plan is my affiliate income. So here it is: what I've actually earned, where it came from, and what hasn't worked yet.
 
