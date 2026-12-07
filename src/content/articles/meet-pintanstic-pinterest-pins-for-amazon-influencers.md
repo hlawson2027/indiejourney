@@ -1,30 +1,30 @@
 ---
-title: "I Built a Tool to Do My Pinterest for Me. Now It Can Do Yours: Meet Pintanstic"
-excerpt: "As an Amazon Influencer, I knew Pinterest could send people to my products, but I never had time to keep up with it. So I built Pintanstic: it turns the Amazon products you promote into ready-to-publish pins, and publishes the ones you approve."
+title: "Coming Soon: Pintanstic, Pinterest Pins for Amazon Influencers, Done for You"
+excerpt: "As an Amazon Influencer, I knew Pinterest could send people to my products, but I never had time to keep up with it. Coming soon: Pintanstic, which turns the Amazon products you promote into ready-to-publish pins, and publishes the ones you approve."
 category: src/content/categories/business.md
 date: 2026-12-07T20:20:00Z
 draft: true
 cover: "/uploads/story-pintanstic.jpg"
-cover_alt: "Pintanstic: Pinterest pins done for you, the tool I built for Amazon Influencers"
+cover_alt: "Pintanstic, coming soon: Pinterest pins done for you, for Amazon Influencers"
 seo:
-  title: "Pintanstic: Pinterest Pins for Amazon Influencers, Done for You | The Indie Journey"
-  description: "Why I built Pintanstic, a Pinterest tool for Amazon Influencers that turns your Amazon products into ready-to-publish pins. How it works, the plans, and how to start free."
+  title: "Coming Soon: Pintanstic, Pinterest Pins for Amazon Influencers | The Indie Journey"
+  description: "Coming soon: Pintanstic, a Pinterest service for Amazon Influencers that turns your Amazon products into ready-to-publish pins. How it works and the plans."
 ---
 Here's a confession from someone who earns money from Amazon links: for a long time, I knew Pinterest could be one of my best sources of traffic, and I barely used it.
 
 It wasn't that I didn't want to. It was the time. Every pin needs a design, a title, a description, the right link and the right board. Do that for every product you promote, every week, and it's a part-time job on its own.
 
-So I did what I tend to do. I built something to fix it.
+So I've created something to fix it, and it's coming soon.
 
 ## Meet Pintanstic
 
-**[Pintanstic](https://pintanstic.com)** is a Pinterest tool built specifically for **Amazon Influencers**, creators and affiliates.
+**[Pintanstic](https://pintanstic.com)** is a Pinterest service made specifically for **Amazon Influencers**, creators and affiliates.
 
 You add the Amazon products you promote, and Pintanstic turns them into ready-to-publish Pinterest pins: designed, written and linked with **your own affiliate tracking ID**. You review them, approve the ones you like, and it publishes them for you at a steady pace.
 
 ![The Pintanstic home page](/uploads/pintanstic-homepage.jpg)
 
-## Why I built it
+## Why Pintanstic
 
 I've been an Amazon Influencer for a while now ([it took me five years to get in](/stories/five-years-to-amazon-influencer-and-vine/)), and the Influencer Program rewards you for getting your products in front of people. Pinterest is perfect for that: people go there to find things to buy, and a good pin keeps working for months.
 
@@ -46,7 +46,7 @@ You don't have to design anything, and Pintanstic never needs your Amazon passwo
 
 ## The plans
 
-There's a **free plan**, so you can try it before you pay anything.
+There will be a **free plan**, so you can try it before you pay anything.
 
 ![Pintanstic plans: Free, Starter and Growth](/uploads/pintanstic-pricing.jpg)
 
@@ -54,7 +54,7 @@ There's a **free plan**, so you can try it before you pay anything.
 - **Starter: $19 a month.** 30 pins every month, with one scheduled pin a day.
 - **Growth: $29 a month.** 60 pins every month, up to two a day, with the option to add 30 more pins for $15 a month.
 
-You can switch plans at any time.
+You'll be able to switch plans at any time.
 
 ## Who it's for
 
@@ -64,10 +64,10 @@ Pintanstic is for you if:
 - You know Pinterest could help, but you **don't have time** to make pins every week
 - You want pins that **look good** without designing them yourself
 
-## Try it for free
+## Coming soon
 
-Pintanstic is brand new, and I'd love you to be one of the first to try it. You can **[start free at pintanstic.com](https://pintanstic.com)** with 15 pins a month, no credit card needed.
+Pintanstic is launching soon. When it opens, you'll be able to start on the **free plan** with 15 pins a month, no credit card needed.
 
-And if you have questions, or ideas for what it should do next, get in touch. I built it to solve my own problem, and I'd love it to solve yours too.
+Keep an eye on **[pintanstic.com](https://pintanstic.com)**, and I'll share the news here as soon as it's live. If you have questions in the meantime, or ideas for what it should do, get in touch. It started as a fix for my own problem, and I'd love it to solve yours too.
 
 *Full disclosure: Pintanstic is my own business.*
