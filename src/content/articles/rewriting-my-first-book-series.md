@@ -7,7 +7,7 @@ draft: true
 series: src/content/series/book-relaunch-diaries.md
 series_part: 1
 cover: "/uploads/under-glass-cover-peek.jpg"
-cover_alt: "A peek at the new Under Glass cover: a crow on a glowing glass dome, seen through torn brown paper"
+cover_alt: "The new Under Glass book wrapped in brown paper and twine, torn open to show a crow on a glowing glass dome, stamped Coming Soon"
 seo:
   title: "Rewriting My First Book Series: The Sanction Trilogy | The Indie Journey"
   description: "Why I'm rewriting The Sanction Series into a new three-book series, The Sanction Trilogy: Under Glass, Among Crows and Into the Sun. What's changing, and what's next."
@@ -60,7 +60,7 @@ I'm not uploading anything until I've finished listening, editing and polishing.
 
 The new books have brand-new **photographic covers**, a completely different look from the originals. I'm not giving them away just yet, but here's a little peek. The full **cover reveal** is coming soon.
 
-![A sneak peek at the new Under Glass cover through torn wrapping paper](/uploads/under-glass-cover-peek.jpg)
+![Under Glass, wrapped in brown paper and twine and torn open for a sneak peek, stamped Coming Soon](/uploads/under-glass-cover-peek.jpg)
 
 Each book will be out as a **Kindle ebook** and a **paperback**, with a matte finish. And before anything goes live, I'm ordering **proof copies**, because there's nothing like holding the real thing in your hands to spot what needs fixing.
 
