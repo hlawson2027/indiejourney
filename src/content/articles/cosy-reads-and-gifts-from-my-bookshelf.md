@@ -18,6 +18,8 @@ The weeks between Christmas and New Year are made for curling up with a book, so
 
 As a designer, I love a colouring book. There's something calming about switching off your phone, putting on a Christmas film and just colouring. These make great stocking fillers, or a cosy activity for a quiet night in.
 
+![My Christmas and winter colouring books: Christmas, Christmas Decorations, Winter Wonderland and Falling Snowflakes](/uploads/books-christmas-coloring.jpg)
+
 - **[Christmas Adult Coloring Book](https://www.amazon.com/dp/1539948811?tag=theindiejourn-20):** festive pages for the holiday season.
 - **[Christmas Decorations: Seasonal Coloring Book](https://www.amazon.com/dp/1540460304?tag=theindiejourn-20):** ornaments, trees and holiday decorations.
 - **[Winter Wonderland: Adult Coloring Book](https://www.amazon.com/dp/1540396371?tag=theindiejourn-20):** snowy winter scenes to colour.
@@ -26,6 +28,8 @@ As a designer, I love a colouring book. There's something calming about switchin
 **Tip:** wrap one up with a pack of coloured pencils and a hot chocolate sachet, and you've got a lovely little gift for a friend.
 
 ## For the sketcher: a winter sketchbook
+
+![Winter Wonder Draw It sketchbook and Author Log](/uploads/books-sketch-and-author-log.jpg)
 
 - **[Winter Wonder: Draw It Artist Collection](https://www.amazon.com/dp/1540559815?tag=theindiejourn-20):** a winter-themed sketchbook for anyone who likes to doodle, draw or plan their own designs.
 
@@ -37,10 +41,14 @@ As a designer, I love a colouring book. There's something calming about switchin
 
 If you'd rather lose yourself in a story, these are my picks for a long, lazy holiday week. Each one is a whole series in one go, so there's no waiting for the next book.
 
+![Live Free or Die complete series and the Age of Madness collection](/uploads/books-series-to-binge.jpg)
+
 - **[Live Free or Die: Complete Series](https://www.amazon.com/dp/B08Q25942R?tag=theindiejourn-20):** all three Live Free or Die books in one boxed set.
 - **[Age of Madness Collection](https://www.amazon.com/dp/B0B6YQW1YH?tag=theindiejourn-20):** three complete Age of Madness series in one collection.
 
 And if you like to start at the very beginning:
+
+![War Kids and Invasion Survivor: First Contact](/uploads/books-start-at-the-beginning.jpg)
 
 - **[War Kids](https://www.amazon.com/dp/B00MS8QWYA?tag=theindiejourn-20):** after a devastating civil war, Jada and Zak must team up to survive.
 - **[Invasion Survivor: First Contact](https://www.amazon.com/dp/1521447578?tag=theindiejourn-20):** the first Invasion Survivor story.
