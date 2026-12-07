@@ -3,7 +3,7 @@ title: "Coming Soon: Pintanstic, Pinterest Pins for Amazon Influencers, Done for
 excerpt: "As an Amazon Influencer, I knew Pinterest could send people to my products, but I never had time to keep up with it. Coming soon: Pintanstic, which turns the Amazon products you promote into ready-to-publish pins, and publishes the ones you approve."
 category: src/content/categories/business.md
 date: 2026-12-07T20:20:00Z
-draft: true
+draft: false
 cover: "/uploads/story-pintanstic.jpg"
 cover_alt: "Pintanstic, coming soon: Pinterest pins done for you, for Amazon Influencers"
 seo:
