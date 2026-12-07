@@ -10,6 +10,8 @@ cover_alt: "2 hours on my storefront, $840: my best month yet"
 seo:
   title: "My Best Month Took Just 2 Hours: What October Taught Me About Building Systems | The Indie Journey"
   description: "How a month of almost no work on my Amazon Influencer storefront became my best month at $840: the videos, Creator Connections and automations that kept earning while I ran the Chicago Marathon."
+series: src/content/series/amazon-affiliate-diaries.md
+series_part: 3
 ---
 October should have been a terrible month for my Amazon storefront.
 

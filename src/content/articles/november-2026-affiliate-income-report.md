@@ -12,6 +12,8 @@ cover_alt: "November affiliate numbers: $702, and past $3,000 in total"
 seo:
   title: "November 2026 Affiliate Income Report: $702 (Real Numbers) | The Indie Journey"
   description: "My November 2026 Amazon Influencer, Creator Connections, offsite link and Walmart Creator earnings, with clicks, best sellers and progress toward our Spain income goal."
+series: src/content/series/amazon-affiliate-diaries.md
+series_part: 4
 ---
 November is done, so here are the real numbers, as promised. When I wrote [How I've Earned $2,878 in Commissions So Far](/stories/my-affiliate-income-journey-so-far/), November was only 25 days old. Now I have the full month.
 

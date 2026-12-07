@@ -11,6 +11,8 @@ cover_alt: "Graphic reading #1, Tuesday Dec 1, $62.94, my best day yet"
 featured: false
 pinned: false
 products: []
+series: src/content/series/amazon-affiliate-diaries.md
+series_part: 5
 ---
 In my [November 2026 Affiliate Income Report](/stories/november-2026-affiliate-income-report/) I shared the monthly totals, but totals hide the days that actually move the needle. So this time I pulled my daily numbers from both of my Amazon store IDs (my onsite storefront and my offsite links from Pinterest, this site and social) and ranked my best days.
 
