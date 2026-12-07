@@ -58,7 +58,7 @@ I'm not uploading anything until I've finished listening, editing and polishing.
 
 ## New covers
 
-The new books have brand-new **photographic covers**, a completely different look from the originals. I'll be sharing them very soon.
+The new books have brand-new **photographic covers**, a completely different look from the originals. I'm not giving them away just yet, but here's a little peek. The full **cover reveal** is coming soon.
 
 Each book will be out as a **Kindle ebook** and a **paperback**, with a matte finish. And before anything goes live, I'm ordering **proof copies**, because there's nothing like holding the real thing in your hands to spot what needs fixing.
 
