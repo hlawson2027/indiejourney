@@ -34,6 +34,14 @@ As a designer, I also cared a lot about how the pins look. They needed to feel l
 
 ![An example pin made by Pintanstic](/uploads/pintanstic-pin-example.jpg)
 
+## Hundreds of hours in the making
+
+I want to be honest about one thing: Pintanstic didn't happen overnight.
+
+Behind it are **hundreds, maybe thousands, of hours** of work: early mornings, late nights and weekends spent getting it right. Designing the pins, rewriting them, testing them, throwing out what didn't work and starting again. Testing every step, then testing it again. Making sure nothing goes out without the customer's approval, and that every pin carries the right affiliate link.
+
+There were plenty of moments when it would have been easier to stop. But every time I saw a pin come out looking like something I'd actually want to click, I knew it was worth it.
+
 ## How it works
 
 1. **Add your Amazon products.** Just the product codes (ASINs) for the things you promote.
@@ -68,6 +76,6 @@ Pintanstic is for you if:
 
 Pintanstic is launching soon. When it opens, you'll be able to start on the **free plan** with 15 pins a month, no credit card needed.
 
-Keep an eye on **[pintanstic.com](https://pintanstic.com)**, and I'll share the news here as soon as it's live. If you have questions in the meantime, or ideas for what it should do, get in touch. It started as a fix for my own problem, and I'd love it to solve yours too.
+Keep an eye on **[pintanstic.com](https://pintanstic.com)**, and I'll share the news here as soon as it's live. If you have questions in the meantime, or ideas for what it should do, get in touch. It started as a fix for my own problem, and after all those hours, I can't wait for it to solve yours too.
 
 *Full disclosure: Pintanstic is my own business.*
