@@ -130,6 +130,10 @@ content:
         label: Pin to the top of its category page
         type: boolean
         default: false
+      - name: on_books_page
+        label: Show in "From the book blog" on the Books page
+        type: boolean
+        default: false
       - name: updated
         label: Last updated (optional)
         type: date

@@ -3,6 +3,7 @@ title: "I'm Rewriting My First Book Series: From The Sanction Series to The Sanc
 excerpt: "Years after I first published The Sanction Series, I'm going back to Skylier's story and rewriting it from the ground up as a new three-book series: Under Glass, Among Crows and Into the Sun. Here's why, and what's changing."
 category: src/content/categories/my-journey.md
 date: 2026-12-07
+on_books_page: true
 draft: false
 series: src/content/series/book-relaunch-diaries.md
 series_part: 1

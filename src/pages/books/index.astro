@@ -2,8 +2,9 @@
 import Base from '../../layouts/Base.astro';
 import Img from '../../components/Img.astro';
 import { settings } from '../../lib/settings';
-import { getBooks, bookHref, bookHasPage } from '../../lib/content';
+import { getBooks, bookHref, bookHasPage, getArticles, articleUrl } from '../../lib/content';
 const books = await getBooks();
+const bookPosts = (await getArticles()).filter((a) => a.data.on_books_page);
 const T = '?tag=theindiejourn-20';
 const SERIES: Record<string, { intro: string; link?: string }> = {
   'Live Free or Die': { intro: 'Age of Madness, a Kurtherian Gambit series. Ryder has been held captive for twenty years, and now it is time for payback.', link: `https://www.amazon.com/dp/B07FKGKQN7${T}` },
@@ -29,6 +30,25 @@ const authorStore = 'https://link.amazon/B0dfVxRst';
       <p class="dek">Dystopian, sci-fi and magical adventures, plus coloring books and notebooks.</p>
     </header>
     <p class="disclosure-top" style="text-align:center">{settings.disclosures.affiliate.replace('This post', 'This page')} {settings.disclosures.amazon}</p>
+    <div class="books-layout">
+    {bookPosts.length > 0 && (
+      <aside class="book-blog" aria-labelledby="book-blog-h">
+        <p class="kick" id="book-blog-h">From the book blog</p>
+        <p class="book-blog-dek">Behind the scenes of my books: rewrites, covers and relaunches.</p>
+        <ul>
+          {bookPosts.map((a) => (
+            <li>
+              <a href={articleUrl(a)}>
+                {a.data.cover && <Img src={a.data.cover} alt="" ratio="32" sizes="(max-width: 960px) 40vw, 280px" />}
+                <span class="bb-title">{a.data.title}</span>
+                <span class="bb-cta">Read the post <span aria-hidden="true">→</span></span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </aside>
+    )}
+    <div class="books-main">
     {books.length ? series.map((sec) => (
       <section class="section" style="margin-top:48px">
         <div class="sec"><h2>{sec}</h2><span class="rule"></span></div>
@@ -52,6 +72,8 @@ const authorStore = 'https://link.amazon/B0dfVxRst';
         {SERIES[sec]?.link && <div style="text-align:center;margin-top:24px"><a class="btn" href={SERIES[sec].link} rel="sponsored noopener" target="_blank">{SERIES[sec].link.includes('link.amazon') ? 'See them all on Amazon' : `See the ${sec} series on Amazon`}</a></div>}
       </section>
     )) : <p class="empty">Books coming soon.</p>}
+    </div>
+    </div>
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:56px 0 8px"><a class="btn solid" href={authorStore} rel="sponsored noopener" target="_blank">Hayley Lawson author store</a><a class="btn solid" href="https://link.amazon/B01gBBk6I" rel="sponsored noopener" target="_blank">H.J. Lawson author store</a><a class="btn solid" href="https://link.amazon/B0911FVf6" rel="sponsored noopener" target="_blank">Lawson author store</a></div>
   </div>
 </Base>

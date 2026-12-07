@@ -38,6 +38,7 @@ const articles = defineCollection({
     products: refs,
     featured: z.boolean().optional().default(false),
     pinned: z.boolean().optional().default(false),
+    on_books_page: z.boolean().optional().default(false),
     series: ref.optional().nullable(),
     series_part: z.coerce.number().optional().nullable(),
     seo,
