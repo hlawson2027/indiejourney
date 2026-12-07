@@ -3,7 +3,7 @@ title: "Cosy Reads and Creative Gifts From My Own Bookshelf"
 excerpt: "Before I was a runner or a blogger, I was writing books. Here are my picks from my own bookshelf for the holidays: Christmas colouring books, a winter sketchbook, and whole series to binge between Christmas and New Year."
 category: src/content/categories/my-journey.md
 date: 2026-12-07
-draft: true
+draft: false
 cover: "/uploads/story-cosy-reads-from-my-bookshelf.jpg"
 cover_alt: "Cosy reads for the holidays: colouring books, sketchbooks and series to binge"
 seo:

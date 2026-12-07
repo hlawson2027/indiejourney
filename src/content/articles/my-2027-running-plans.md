@@ -3,7 +3,7 @@ title: "My 2027 Running Plans: New York Again, and Berlin One Day"
 excerpt: "After a year of 13 running events, from a desert ultra to two marathons, here's what's next: my guaranteed place in the 2027 NYC Marathon, keeping up my lunch-break strength training, and my dream of running Berlin."
 category: src/content/categories/running-adventures.md
 date: 2026-12-07
-draft: true
+draft: false
 cover: "/uploads/story-2027-running-plans.jpg"
 cover_alt: "2027, my running plans: New York again, and Berlin one day"
 seo:
