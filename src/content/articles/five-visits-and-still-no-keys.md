@@ -68,4 +68,6 @@ That's where I am as I write this. I have a record of five unsuccessful visits, 
 
 I can open my ledger and see exactly what rent is missing. What I can't find in it is the time I've spent chasing paperwork, ringing the service company and trying to coordinate a visit around a pest-control booking. And after all of that, I still don't know whether I'll be collecting the keys or paying somebody to knock on the door again.
 
+**Update:** my tenant has now accepted cash for keys. Read what happened next in [Cash for Keys: This Time, My Tenant Said Yes](/stories/cash-for-keys-getting-my-property-back/).
+
 *I'm not a lawyer, and this is my own experience, not legal advice. If you're dealing with unpaid rent, speak to a licensed attorney in your state.*

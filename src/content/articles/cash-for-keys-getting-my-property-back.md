@@ -3,7 +3,7 @@ title: "Cash for Keys: This Time, My Tenant Said Yes"
 excerpt: "After five unanswered visits, I offered my tenant cash for keys again. This time they accepted. Here's what happened next: $1,000 to get my keys back, new locks to remove, squatters next door, and my plan to sell."
 category: src/content/categories/landlord-diaries.md
 date: 2026-12-07
-draft: true
+draft: false
 cover: "/uploads/story-cash-for-keys.jpg"
 cover_alt: "Cash for keys: this time, they said yes"
 seo:
