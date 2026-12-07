@@ -303,3 +303,13 @@ main { padding-top: 44px; }
   .books-main { order: 1; }
   .book-blog ul { grid-template-columns: 1fr; }
 }
+
+/* Book blog panel: compact on desktop so every post fits on screen while it stays in view */
+@media (min-width: 1000px) {
+  .book-blog { max-height: calc(100vh - 110px); overflow-y: auto; }
+  .book-blog li a { display: grid; grid-template-columns: 84px 1fr; gap: 0 12px; align-items: start; }
+  .book-blog li .media { grid-row: span 2; margin: 0; padding-top: 0 !important; height: 84px; aspect-ratio: auto; }
+  .book-blog li .media img { width: 100%; height: 100%; object-fit: cover; }
+  .bb-title { font-size: 16px; }
+  .bb-cta { font-size: 12px; margin-top: 4px; }
+}
