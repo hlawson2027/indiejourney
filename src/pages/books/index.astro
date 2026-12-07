@@ -41,6 +41,7 @@ const authorStore = 'https://link.amazon/B0dfVxRst';
               <a href={articleUrl(a)}>
                 {a.data.cover && <Img src={a.data.cover} alt="" ratio="32" sizes="(max-width: 960px) 40vw, 280px" />}
                 <span class="bb-title">{a.data.title}</span>
+                {a.data.excerpt && <span class="bb-excerpt">{a.data.excerpt}</span>}
                 <span class="bb-cta">Read the post <span aria-hidden="true">→</span></span>
               </a>
             </li>
