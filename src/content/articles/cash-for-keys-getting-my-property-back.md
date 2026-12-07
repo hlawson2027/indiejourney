@@ -1,6 +1,6 @@
 ---
 title: "Cash for Keys: This Time, My Tenant Said Yes"
-excerpt: "After five unanswered visits, I offered my tenant cash for keys again. This time they accepted. Here's what happened next: new locks to remove, a locksmith to book, and a race to secure the property with squatters next door."
+excerpt: "After five unanswered visits, I offered my tenant cash for keys again. This time they accepted. Here's what happened next: $1,000 to get my keys back, new locks to remove, squatters next door, and my plan to sell."
 category: src/content/categories/landlord-diaries.md
 date: 2026-12-07
 draft: true
@@ -34,7 +34,7 @@ I can't tell you how much of a relief that message was. After weeks of chasing p
 
 Agreeing the deal is only the start. Here's what else comes with getting the property back:
 
-- **The payment itself.** I'm paying the tenant to hand back the keys, on top of the rent that's already gone.
+- **The payment itself.** I'm paying the tenant **$1,000** to hand back the keys, on top of the rent that's already gone.
 - **The locks.** The tenant had put in new locks without my permission, so my old keys wouldn't have worked anyway. They're taking those locks out when they leave.
 - **A locksmith.** Once their locks are out, I need a locksmith to fit new ones and set everything up, so I'm the only one with keys.
 
@@ -42,10 +42,18 @@ Agreeing the deal is only the start. Here's what else comes with getting the pro
 
 And there's another twist. There are **squatters in the property next door**.
 
-That changes everything. An empty property next to squatters is a risk, and I can't leave it standing empty for long. So as soon as I have the keys, I need my building team in quickly to:
+That changes everything. An empty property next to squatters is a risk, and I can't leave it standing empty for long. So as soon as I have the keys, I need my building team in quickly to **board it up** so no one can get in while it's empty.
 
-1. **Board it up** so no one can get in while it's empty.
-2. **Fix it up**, ready for the next chapter.
+## The plan: clear it, treat it, fix it, sell it
+
+Once the property is secure, there's a clear order to things:
+
+1. **The junk team goes in first** to clear out everything that's been left behind.
+2. **Then pest control.** There's no point treating a property that's still full of junk, so the clear-out has to come first.
+3. **Then the building team fixes it up.**
+4. **And then I'll list it for sale.**
+
+I've decided not to rent this one out again. Once it's done up, it's going on the market.
 
 ## What I'd tell other landlords
 
@@ -54,11 +62,12 @@ That changes everything. An empty property next to squatters is a risk, and I ca
 - **Pay on handover.** Hand over the cash when you get the keys and have checked the property is empty, not before.
 - **Change the locks straight away.** You never know who else has a copy.
 - **Secure an empty property fast**, especially if there's any risk of squatters nearby.
-- **Budget for the extras.** The payment is only part of the cost. Locksmiths, repairs and lost rent all add up.
+- **Budget for the extras.** The payment is only part of the cost. Locksmiths, junk removal, pest control, repairs and lost rent all add up.
+- **Clear out before pest control.** Get the junk out first, so the treatment can reach everywhere it needs to.
 
 ## What's next
 
-I'm not celebrating until the keys are in my hand and the locks are changed. Once I'm back in, I'll find out what state the property is in and what it will take to get it ready again.
+I'm not celebrating until the keys are in my hand and the locks are changed. Once I'm back in, I'll find out what state the property is in and what it will take to get it ready to sell.
 
 I'll share the next part soon.
 
