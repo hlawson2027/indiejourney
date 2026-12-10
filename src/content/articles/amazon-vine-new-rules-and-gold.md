@@ -2,7 +2,7 @@
 title: "Amazon Vine's New Rules, and the Day I Made Gold"
 excerpt: "On the same day Amazon announced new Vine rules, including an 80% minimum review rate from January 6, 2027, I qualified for Gold. Here's what's changing, what Gold actually means, and how I'm turning my Vine products into affiliate income."
 category: src/content/categories/business.md
-date: 2026-12-10T14:00:00Z
+date: 2026-12-10T13:30:00Z
 draft: false
 pinned: false
 cover: "/uploads/story-amazon-vine-gold.jpg"
