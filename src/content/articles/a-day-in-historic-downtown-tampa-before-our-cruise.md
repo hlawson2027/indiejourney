@@ -3,7 +3,7 @@ title: "Before We Sailed: A Day in Historic Downtown Tampa"
 excerpt: "Callie and I started our mother-daughter cruise with time in downtown Tampa: a 1920s skyscraper hotel, a courthouse turned hotel, a marble church, a giant music mural and the silver minarets of Plant Hall."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/cruise-diaries.md
 series_part: 1
 cover: "/uploads/tampa-plant-hall.jpg"

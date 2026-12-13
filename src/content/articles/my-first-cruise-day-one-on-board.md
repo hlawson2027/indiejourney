@@ -3,7 +3,7 @@ title: "My First Ever Cruise: Day One on Board With Callie"
 excerpt: "Sail-away from Tampa, our balcony, silly selfies, a glittering atrium, a show in the theatre and the top deck at night. Day one of my first ever cruise, with my daughter Callie."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/cruise-diaries.md
 series_part: 2
 cover: "/uploads/cruise-balcony-selfie-shout.jpg"
