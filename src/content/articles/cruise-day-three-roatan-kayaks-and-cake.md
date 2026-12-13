@@ -3,7 +3,7 @@ title: "Cruise Day Three: Roatán, Kayaks and Cake on the Balcony"
 excerpt: "A colourful port, water so clear you can see the coral from the ship, a jungle viewpoint over the reef, kayaking in the Caribbean, and cake on our balcony while we watched the late passengers run for the ship."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/cruise-diaries.md
 series_part: 4
 cover: "/uploads/roatan-kayak-paddle.jpg"

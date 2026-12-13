@@ -3,7 +3,7 @@ title: "Cruise Last Day: Cave Tubing Through the Jungle in Belize"
 excerpt: "Our final port: helmets, head torches and big green rubber rings, a walk through the Belize jungle, and floating through dark limestone caves on the Caves Branch River."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/cruise-diaries.md
 series_part: 5
 cover: "/uploads/belize-tubes-jungle.jpg"

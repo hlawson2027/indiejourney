@@ -3,7 +3,7 @@ title: "Cruise Day Two: The Tulum Ruins and Swimming Through Cenote Caves"
 excerpt: "Our first port day: Maya ruins on a cliff above the Caribbean, turquoise sea views, swimming through the caves at Casa Tortuga's cenotes, and a white dress for dinner back on board."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/cruise-diaries.md
 series_part: 3
 cover: "/uploads/tulum-el-castillo.jpg"
@@ -109,4 +109,4 @@ And the view from our balcony, with the sun sitting low over the sea, was the pe
 - **Use the life jackets.** They're provided at the cenotes, and they make it easy to relax and float.
 - **Take a waterproof phone case.** The cave cenotes are worth photographing.
 
-Missed the start? Read [Part 1, our day in Tampa](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/), and [Part 2, day one on board](/stories/my-first-cruise-day-one-on-board/).
+Missed the start? Read [Part 1, our day in Tampa](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/), and [Part 2, day one on board](/stories/my-first-cruise-day-one-on-board/). Next: [Part 4, Roatán](/stories/cruise-day-three-roatan-kayaks-and-cake/).

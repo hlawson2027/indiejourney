@@ -93,4 +93,4 @@ We ended the night up on the top deck. It was dark all around us, except for the
 - **Pack something to dress up in.** Lots of people get dressed up in the evenings, and the atrium is made for photos.
 - **Explore the ship on day one.** Find the theatre, lounges and top deck early, so you know where everything is.
 
-Missed Part 1? Read about [our day in historic downtown Tampa before we sailed](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/).
+Missed Part 1? Read about [our day in historic downtown Tampa before we sailed](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/). Next: [Part 3, the Tulum ruins and cenotes](/stories/cruise-day-two-tulum-ruins-and-cenotes/).
