@@ -88,6 +88,20 @@ Back on the ship, Callie changed into a white dress for dinner, and our balcony 
 
 ![Callie at dinner in the ship's restaurant, holding up a piece of bread](/uploads/cruise-callie-dinner.jpg)
 
+After dinner we did our now-traditional photo stop in the atrium.
+
+![Callie smiling in her white dress in the ship's atrium, with decks of balconies and blue lights behind her](/uploads/cruise-callie-atrium-white.jpg)
+
+Then it was up to the top deck, where Callie decided she was a model.
+
+![Callie striking a pose on the top deck at night, one arm in the air](/uploads/cruise-callie-top-deck-pose.jpg)
+
+![Callie making a peace sign on the lit-up top deck at night](/uploads/cruise-callie-top-deck-peace.jpg)
+
+And the view from our balcony, with the sun sitting low over the sea, was the perfect way to finish.
+
+![The sun low over the sea, seen from our balcony, with a path of light on the water](/uploads/cruise-balcony-sun-over-sea.jpg)
+
 ## My tips for Tulum and the cenotes
 
 - **Bring a swimsuit.** You'll want to swim in the cenotes, and there's a beach below the ruins too.
