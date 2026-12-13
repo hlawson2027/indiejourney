@@ -58,6 +58,8 @@ Then it was time to get on the water. Callie took a yellow kayak out on the blue
 
 Back on board, we had the best seats in the house. We sat on our balcony eating cake and watched the passengers who were late for the ship running along the pier to make it on board. Pure entertainment, and a very good reason to keep an eye on the time when you're ashore.
 
+![Callie pulling a face over plates of cakes, bread and cheese on our balcony](/uploads/roatan-balcony-cakes.jpg)
+
 ## My tips for Roatán
 
 - **Look down from your balcony.** The water by the pier is so clear you can see the coral.
@@ -65,4 +67,4 @@ Back on board, we had the best seats in the house. We sat on our balcony eating 
 - **Get on the water.** Kayaking is an easy, fun way to enjoy the sea.
 - **Watch the clock.** The ship won't wait, so leave plenty of time to get back on board.
 
-Missed the start? Read [Part 1, our day in Tampa](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/), [Part 2, day one on board](/stories/my-first-cruise-day-one-on-board/) and [Part 3, the Tulum ruins and cenotes](/stories/cruise-day-two-tulum-ruins-and-cenotes/).
+Missed the start? Read [Part 1, our day in Tampa](/stories/a-day-in-historic-downtown-tampa-before-our-cruise/), [Part 2, day one on board](/stories/my-first-cruise-day-one-on-board/) and [Part 3, the Tulum ruins and cenotes](/stories/cruise-day-two-tulum-ruins-and-cenotes/). Next: [Part 5, cave tubing in Belize](/stories/cruise-last-day-cave-tubing-in-belize/).
