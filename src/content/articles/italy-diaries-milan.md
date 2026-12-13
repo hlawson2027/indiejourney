@@ -65,4 +65,4 @@ And Callie went on a croissant mission. Even the fast-food menus here have pista
 - **Look at the shutters.** Some of the best street art only shows when the shops are closed.
 - **Wear comfy shoes.** You'll walk miles on cobbles.
 
-Next in the Italy Diaries: [my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/).
+Next in the Italy Diaries: my sister's wedding in Lucca, coming soon.
