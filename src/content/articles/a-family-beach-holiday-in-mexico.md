@@ -3,7 +3,7 @@ title: "Sun, Sea and Silent Discos: Our Family Beach Holiday in Mexico"
 excerpt: "Paddling at sunrise, nachos by the pool, an infinity pool facing the waves, ice cream, a silent disco and a lot of sun hats. A family beach holiday in Mexico with Gavin and Callie."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 cover: "/uploads/mexico-paddle-sunrise.jpg"
 cover_alt: "Callie and Gavin paddling in the calm sea at sunrise, a wooden pier and palapa behind them"
 seo:
