@@ -40,6 +40,14 @@ My favourite was a yellow shutter covered in grinning black cats, each with its 
 
 ![Grinning black cats with drinks painted on a yellow shop shutter](/uploads/milan-cat-shutter.jpg)
 
+## A demonstration at La Scala
+
+Outside La Scala, the opera house, we came across a huge pro-Palestine demonstration, with musicians playing in the square in front of the crowd.
+
+<video controls playsinline preload="metadata" poster="/video/milan-la-scala-1.jpg" style="width:100%;max-width:640px;display:block;margin:24px auto;border-radius:4px"><source src="/video/milan-la-scala-1.mp4" type="video/mp4">The crowd and flags outside La Scala.</video>
+
+<video controls playsinline preload="metadata" poster="/video/milan-la-scala-2.jpg" style="width:100%;max-width:640px;display:block;margin:24px auto;border-radius:4px"><source src="/video/milan-la-scala-2.mp4" type="video/mp4">Musicians playing in the square in front of La Scala.</video>
+
 ## Wandering the streets
 
 Milan is a city for walking: tall cream buildings with iron balconies, trams rattling over the cobbles and a café on every corner.
