@@ -3,7 +3,7 @@ title: "Italy Diaries: First Stop, Milan"
 excerpt: "The white marble Duomo, the glass-roofed Galleria, grinning cats painted on shop shutters and Callie's croissant mission. The first stop on our family trip to Italy."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 1
 cover: "/uploads/milan-duomo.jpg"
@@ -65,4 +65,4 @@ And Callie went on a croissant mission. Even the fast-food menus here have pista
 - **Look at the shutters.** Some of the best street art only shows when the shops are closed.
 - **Wear comfy shoes.** You'll walk miles on cobbles.
 
-Next in the Italy Diaries: more to come.
+Next in the Italy Diaries: [my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/).
