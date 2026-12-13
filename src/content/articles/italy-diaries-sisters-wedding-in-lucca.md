@@ -3,7 +3,7 @@ title: "Italy Diaries: My Sister's Wedding in Lucca"
 excerpt: "A villa in the Tuscan hills, red dresses by the pool, a bride in feathers and sunglasses, dinner under festoon lights, dancing in an old stone barn and a midnight swim. My sister's wedding near Lucca."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 2
 cover: "/uploads/lucca-bride-groom.jpg"
@@ -75,4 +75,4 @@ And because it was still warm at midnight, the party ended in the pool.
 - **Pack your swimsuit.** You never know when the party will end up in the pool.
 - **Stay a few extra days.** A villa in the hills is the perfect place to recover.
 
-Missed the start? Read [Part 1, Milan](/stories/italy-diaries-milan/).
+Missed the start? Read [Part 1, Milan](/stories/italy-diaries-milan/). Next: Florence, coming soon.
