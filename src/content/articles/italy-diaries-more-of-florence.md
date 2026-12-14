@@ -3,7 +3,7 @@ title: "Italy Diaries: More of Florence, From Street Art to Supper"
 excerpt: "Paste-ups on the back streets, bronze sculptures in the piazzas, a cake shop window, leather market stalls, a Tuscan beef stew, seafood pasta and one last look at the dome before we caught the train home."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 4
 cover: "/uploads/florence-street-dome-evening.jpg"
@@ -93,4 +93,4 @@ And then it was over: suitcases, stickers and all, off to the station.
 - **Eat where the locals eat.** A small trattoria beats a busy square.
 - **Leave time for the market.** Even if you don't buy, it's fun to browse.
 
-Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/) and [Part 3, a day in Florence](/stories/italy-diaries-florence/).
+Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/) and [Part 3, a day in Florence](/stories/italy-diaries-florence/). Next: Venice, coming soon.

@@ -83,4 +83,4 @@ As the evening cooled down, we ended back at the cathedral, watching the horse-d
 - **Book ahead for the big sights.** Climbing the dome or seeing the real David needs a ticket, and they sell out.
 - **Walk to the river.** The view along the Arno is free and unforgettable.
 
-Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), and [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/). Next: more of Florence, coming soon.
+Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), and [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/). Next: [Part 4, more of Florence](/stories/italy-diaries-more-of-florence/).
