@@ -3,7 +3,7 @@ title: "Italy Diaries: Venice at Sunset, and Goodbye to Italy"
 excerpt: "Quiet back streets, a tree full of white blossom, wooden street art, a bronze panther, a sunset over St Mark's and one last night walk. The final part of our family trip to Italy."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 6
 cover: "/uploads/venice-sunset-campanile.jpg"

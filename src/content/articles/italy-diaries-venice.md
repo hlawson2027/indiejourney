@@ -3,7 +3,7 @@ title: "Italy Diaries: Last Stop, Venice"
 excerpt: "Water-bus rides across the lagoon, quiet canals and gondolas, Santa Maria della Salute, St Mark's Basilica, gelato by the water and one last family selfie on a bridge over the Grand Canal."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 5
 cover: "/uploads/venice-gondola-bridge.jpg"

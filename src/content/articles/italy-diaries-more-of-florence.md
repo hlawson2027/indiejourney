@@ -93,4 +93,4 @@ And then it was over: suitcases, stickers and all, off to the station.
 - **Eat where the locals eat.** A small trattoria beats a busy square.
 - **Leave time for the market.** Even if you don't buy, it's fun to browse.
 
-Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/) and [Part 3, a day in Florence](/stories/italy-diaries-florence/). Next: Venice, coming soon.
+Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/) and [Part 3, a day in Florence](/stories/italy-diaries-florence/). Next: [Part 5, Venice](/stories/italy-diaries-venice/).
