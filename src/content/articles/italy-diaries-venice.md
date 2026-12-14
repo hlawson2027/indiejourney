@@ -80,7 +80,7 @@ Then St Mark's Basilica, covered in golden mosaics and marble columns.
 
 ![Callie in front of St Mark's Basilica and its golden mosaics](/uploads/venice-callie-st-marks.jpg)
 
-And to finish, one last family selfie on a bridge over the Grand Canal. All three of us, together, at the end of a brilliant trip.
+And a family selfie on a bridge over the Grand Canal, all three of us together.
 
 ![A family selfie of Callie, Gavin and me on a bridge over the Grand Canal](/uploads/venice-family-selfie.jpg)
 
@@ -90,5 +90,7 @@ And to finish, one last family selfie on a bridge over the Grand Canal. All thre
 - **Get lost on purpose.** The quietest, prettiest canals are away from the main routes.
 - **Follow the signs.** The yellow "Per Rialto" and "Per San Marco" signs will always get you back.
 - **Stop for gelato.** It's practically compulsory.
+
+Next: [Part 6, Venice at sunset](/stories/italy-diaries-venice-at-sunset/), the last part of the trip.
 
 Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/), [Part 3, a day in Florence](/stories/italy-diaries-florence/) and [Part 4, more of Florence](/stories/italy-diaries-more-of-florence/).
