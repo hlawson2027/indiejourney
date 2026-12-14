@@ -3,7 +3,7 @@ title: "Italy Diaries: A Day in Florence"
 excerpt: "Brunelleschi's dome, Giotto's bell tower, the Fountain of Neptune, David in Piazza della Signoria and the view along the Arno. A hot, happy day in Florence with Gavin and Callie."
 category: src/content/categories/travel.md
 date: 2026-12-13
-draft: true
+draft: false
 series: src/content/series/italy-diaries.md
 series_part: 3
 cover: "/uploads/florence-baptistery-duomo.jpg"
@@ -83,4 +83,4 @@ As the evening cooled down, we ended back at the cathedral, watching the horse-d
 - **Book ahead for the big sights.** Climbing the dome or seeing the real David needs a ticket, and they sell out.
 - **Walk to the river.** The view along the Arno is free and unforgettable.
 
-Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), and [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/).
+Missed the earlier parts? Read [Part 1, Milan](/stories/italy-diaries-milan/), and [Part 2, my sister's wedding in Lucca](/stories/italy-diaries-sisters-wedding-in-lucca/). Next: more of Florence, coming soon.

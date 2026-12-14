@@ -75,4 +75,4 @@ And because it was still warm at midnight, the party ended in the pool.
 - **Pack your swimsuit.** You never know when the party will end up in the pool.
 - **Stay a few extra days.** A villa in the hills is the perfect place to recover.
 
-Missed the start? Read [Part 1, Milan](/stories/italy-diaries-milan/). Next: Florence, coming soon.
+Missed the start? Read [Part 1, Milan](/stories/italy-diaries-milan/). Next: [Part 3, a day in Florence](/stories/italy-diaries-florence/).
